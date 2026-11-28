@@ -9074,8 +9074,8 @@
    "place": {
     "address": "WESTWOOD BLVD/WILSHIRE BLVD",
     "kind": "address",
-    "lat": 34.0598952,
-    "lon": -118.441236,
+    "lat": 34.0587567,
+    "lon": -118.443379,
     "name": null,
     "radius_m": 0
    },
@@ -9581,8 +9581,8 @@
    "place": {
     "address": "2800-BLOCK WILSHIRE BLVD",
     "kind": "block",
-    "lat": 34.0443496,
-    "lon": -118.4671754,
+    "lat": 34.0602852,
+    "lon": -118.4382396,
     "name": null,
     "radius_m": 80
    },
@@ -10355,8 +10355,8 @@
    "place": {
     "address": "611 CHARLES E YOUNG DR E",
     "kind": "building",
-    "lat": 34.0695409,
-    "lon": -118.4402402,
+    "lat": 34.0709741,
+    "lon": -118.4396451,
     "name": "BOYER HALL",
     "radius_m": 0
    },
@@ -11987,8 +11987,8 @@
    "place": {
     "address": "622 ROSE AVENUE",
     "kind": "building",
-    "lat": 34.017202,
-    "lon": -118.4380945,
+    "lat": 34.0177637,
+    "lon": -118.4370969,
     "name": "VFC - IRMA COLEN ADMINISTRATION BUILDING",
     "radius_m": 0
    },
@@ -34973,10 +34973,10 @@
    "title": "Sensitive report"
   }
  ],
- "generated_at": "2026-11-27T20:54:27-08:00",
+ "generated_at": "2026-11-28T14:56:38-08:00",
  "schema": 1,
  "source": {
-  "fetched_at": "2026-11-28T04:53:11.513646+00:00",
+  "fetched_at": "2026-11-28T22:55:25.233758+00:00",
   "log_first_day": "2026-09-28",
   "log_last_day": "2026-11-27",
   "name": "UCLA PD Daily Crime and Fire Log",
