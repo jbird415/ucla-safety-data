@@ -7252,8 +7252,8 @@
    "place": {
     "address": "LE CONTE AVE/GAYLEY AVE",
     "kind": "address",
-    "lat": 34.0639185,
-    "lon": -118.448082,
+    "lat": 34.0639918,
+    "lon": -118.448286,
     "name": null,
     "radius_m": 0
    },
@@ -9074,8 +9074,8 @@
    "place": {
     "address": "WESTWOOD BLVD/WILSHIRE BLVD",
     "kind": "address",
-    "lat": 34.0598952,
-    "lon": -118.441236,
+    "lat": 34.0588626,
+    "lon": -118.444825,
     "name": null,
     "radius_m": 0
    },
@@ -9581,8 +9581,8 @@
    "place": {
     "address": "2800-BLOCK WILSHIRE BLVD",
     "kind": "block",
-    "lat": 34.0602852,
-    "lon": -118.4382396,
+    "lat": 34.0551848,
+    "lon": -118.4529951,
     "name": null,
     "radius_m": 80
    },
@@ -10355,8 +10355,8 @@
    "place": {
     "address": "611 CHARLES E YOUNG DR E",
     "kind": "building",
-    "lat": 34.0695409,
-    "lon": -118.4402402,
+    "lat": 34.0709741,
+    "lon": -118.4396451,
     "name": "BOYER HALL",
     "radius_m": 0
    },
@@ -34973,10 +34973,10 @@
    "title": "Sensitive report"
   }
  ],
- "generated_at": "2026-11-29T15:19:21-08:00",
+ "generated_at": "2026-11-29T20:28:00-08:00",
  "schema": 1,
  "source": {
-  "fetched_at": "2026-11-29T23:18:00.673810+00:00",
+  "fetched_at": "2026-11-30T04:26:30.737406+00:00",
   "log_first_day": "2026-09-28",
   "log_last_day": "2026-11-27",
   "name": "UCLA PD Daily Crime and Fire Log",
