@@ -3299,10 +3299,10 @@
    "occurred_from": "2026-11-20T20:19:30-08:00",
    "occurred_to": "2026-11-20T20:19:30-08:00",
    "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
+    "address": "595 CHARLES E YOUNG DR E",
+    "kind": "address",
+    "lat": 34.0692437,
+    "lon": -118.441226,
     "name": null,
     "radius_m": 0
    },
@@ -4985,8 +4985,8 @@
    "place": {
     "address": "612 CHARLES E YOUNG DR E",
     "kind": "address",
-    "lat": 34.0695409,
-    "lon": -118.4402402,
+    "lat": 34.0709741,
+    "lon": -118.4396451,
     "name": null,
     "radius_m": 0
    },
@@ -8327,8 +8327,8 @@
    "place": {
     "address": "612 CHARLES E YOUNG DR E",
     "kind": "address",
-    "lat": 34.0695409,
-    "lon": -118.4402402,
+    "lat": 34.0709741,
+    "lon": -118.4396451,
     "name": null,
     "radius_m": 0
    },
@@ -9074,8 +9074,8 @@
    "place": {
     "address": "WESTWOOD BLVD/WILSHIRE BLVD",
     "kind": "address",
-    "lat": 34.0587567,
-    "lon": -118.443379,
+    "lat": 34.0598952,
+    "lon": -118.441236,
     "name": null,
     "radius_m": 0
    },
@@ -9581,8 +9581,8 @@
    "place": {
     "address": "2800-BLOCK WILSHIRE BLVD",
     "kind": "block",
-    "lat": 34.0402326,
-    "lon": -118.4722465,
+    "lat": 34.0443496,
+    "lon": -118.4671754,
     "name": null,
     "radius_m": 80
    },
@@ -34973,10 +34973,10 @@
    "title": "Sensitive report"
   }
  ],
- "generated_at": "2026-12-02T06:38:24-08:00",
+ "generated_at": "2026-12-02T10:26:32-08:00",
  "schema": 1,
  "source": {
-  "fetched_at": "2026-12-02T14:36:12.235340+00:00",
+  "fetched_at": "2026-12-02T18:25:10.082462+00:00",
   "log_first_day": "2026-09-28",
   "log_last_day": "2026-11-27",
   "name": "UCLA PD Daily Crime and Fire Log",
