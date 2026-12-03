@@ -2,6 +2,2407 @@
  "events": [
   {
    "case_id": null,
+   "category": "vehicle",
+   "charges": [
+    "GRAND THEFT AUTO"
+   ],
+   "disposition": "CANCELLED BY REPORTING PARTY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068827",
+   "occurred_from": "2026-12-02T12:28:16-08:00",
+   "occurred_to": "2026-12-02T12:28:16-08:00",
+   "place": {
+    "address": "331 CHARLES E YOUNG DR W",
+    "kind": "address",
+    "lat": 34.072691346819,
+    "lon": -118.439707969077,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-02T12:28:16-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Vehicle theft"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUSPICIOUS CIRCUMSTANCES"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068788",
+   "occurred_from": "2026-12-02T10:35:52-08:00",
+   "occurred_to": "2026-12-02T10:35:52-08:00",
+   "place": {
+    "address": "675 CHARLES E YOUNG DR S",
+    "kind": "address",
+    "lat": 34.0670138,
+    "lon": -118.443048,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-02T10:35:52-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Suspicious activity"
+  },
+  {
+   "case_id": null,
+   "category": "vandalism",
+   "charges": [
+    "VANDALISM REPORT"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068786",
+   "occurred_from": "2026-12-02T10:28:55-08:00",
+   "occurred_to": "2026-12-02T10:28:55-08:00",
+   "place": {
+    "address": "555 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.068268713913,
+    "lon": -118.445052132064,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-02T10:28:55-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Vandalism"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "FIRE ALARM DRILL"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068780",
+   "occurred_from": "2026-12-02T10:04:11-08:00",
+   "occurred_to": "2026-12-02T10:04:11-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-02T10:04:11-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Fire alarm drill"
+  },
+  {
+   "case_id": "26-2381",
+   "category": "violent",
+   "charges": [
+    "BATTERY"
+   ],
+   "disposition": "OPEN CASE: TO BE ASSIGNED",
+   "disposition_date": "2026-12-02",
+   "hidden_default": false,
+   "id": "2026068763",
+   "occurred_from": "2026-12-02T04:00:00-08:00",
+   "occurred_to": "2026-12-02T04:00:00-08:00",
+   "place": {
+    "address": "1250 16TH ST",
+    "kind": "building",
+    "lat": 34.027579308024,
+    "lon": -118.486185163843,
+    "name": "UCLA SANTA MONICA HOSPITAL",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-02T07:37:28-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Battery"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "UNAUTHORIZED SUBJECTS"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068762",
+   "occurred_from": "2026-12-02T07:24:22-08:00",
+   "occurred_to": "2026-12-02T07:24:22-08:00",
+   "place": {
+    "address": "611 GAYLEY AVE",
+    "kind": "address",
+    "lat": 34.068054170462,
+    "lon": -118.448757077153,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-02T07:24:22-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Unauthorized people"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "FIRE ALARM DRILL"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068757",
+   "occurred_from": "2026-12-02T06:24:56-08:00",
+   "occurred_to": "2026-12-02T06:24:56-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-02T06:24:56-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Fire alarm drill"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "FIRE ALARM"
+   ],
+   "disposition": "ACCIDENTALLY CHOSE NEW EVENT",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068755",
+   "occurred_from": "2026-12-02T05:10:35-08:00",
+   "occurred_to": "2026-12-02T05:10:35-08:00",
+   "place": {
+    "address": "757 WESTWOOD PZ",
+    "kind": "building",
+    "lat": 34.065912663582,
+    "lon": -118.445274621639,
+    "name": "RONALD REAGAN UCLA MEDICAL CENTER",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-02T05:10:35-08:00",
+   "sensitive": false,
+   "status": "unknown",
+   "title": "Fire alarm"
+  },
+  {
+   "case_id": "26-2380",
+   "category": "weapons",
+   "charges": [
+    "BOMB THREAT"
+   ],
+   "disposition": "OPEN CASE: TO BE ASSIGNED",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068754",
+   "occurred_from": "2026-12-02T04:54:35-08:00",
+   "occurred_to": "2026-12-02T04:54:35-08:00",
+   "place": {
+    "address": "1250 16TH ST",
+    "kind": "building",
+    "lat": 34.027579308024,
+    "lon": -118.486185163843,
+    "name": "UCLA SANTA MONICA HOSPITAL",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-02T04:54:35-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Bomb threat"
+  },
+  {
+   "case_id": "26-2379",
+   "category": "suspicious",
+   "charges": [
+    "NONSTUDENT REFUSE TO LEAVE CAMPUS"
+   ],
+   "disposition": "OPEN CASE: TO BE ASSIGNED",
+   "disposition_date": "2026-12-02",
+   "hidden_default": false,
+   "id": "2026068731",
+   "occurred_from": "2026-12-01T23:23:00-08:00",
+   "occurred_to": "2026-12-01T23:23:00-08:00",
+   "place": {
+    "address": "100 MEDICAL PZ",
+    "kind": "building",
+    "lat": 34.065127970185,
+    "lon": -118.445827971787,
+    "name": "MEDICAL PLAZA 100 MANOUKIAN MEDICAL BLDG",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T23:23:17-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "FIRE DETAIL"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068714",
+   "occurred_from": "2026-12-01T22:28:48-08:00",
+   "occurred_to": "2026-12-01T22:28:48-08:00",
+   "place": {
+    "address": "420 CHARLES E YOUNG DR W",
+    "kind": "building",
+    "lat": 34.0701724,
+    "lon": -118.4490915,
+    "name": "LOS ANGELES TENNIS CENTER",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T22:28:48-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Fire department detail"
+  },
+  {
+   "case_id": null,
+   "category": "admin",
+   "charges": [
+    "FIRE FOLLOW UP INVESTIGATION"
+   ],
+   "disposition": "REPORT TAKEN",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068712",
+   "occurred_from": "2026-12-01T22:21:52-08:00",
+   "occurred_to": "2026-12-01T22:21:52-08:00",
+   "place": {
+    "address": "430 CHARLES E YOUNG DR W",
+    "kind": "building",
+    "lat": 34.0702828,
+    "lon": -118.4491604,
+    "name": "WASSERMAN FOOTBALL CENTER",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T22:21:52-08:00",
+   "sensitive": false,
+   "status": "unknown",
+   "title": "Investigation"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUBJECT REFUSING TO LEAVE"
+   ],
+   "disposition": "CANCELLED BY REPORTING PARTY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068690",
+   "occurred_from": "2026-12-01T19:27:17-08:00",
+   "occurred_to": "2026-12-01T19:27:17-08:00",
+   "place": {
+    "address": "308 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.073763709947,
+    "lon": -118.445122485249,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T19:27:17-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUBJECT REFUSING TO LEAVE"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068686",
+   "occurred_from": "2026-12-01T19:05:41-08:00",
+   "occurred_to": "2026-12-01T19:05:41-08:00",
+   "place": {
+    "address": "757 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.065912663582,
+    "lon": -118.445274621639,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T19:05:41-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": "26-2378",
+   "category": "other",
+   "charges": [
+    "MISSING PERSON REPORT"
+   ],
+   "disposition": "OPEN CASE: TO BE ASSIGNED",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068684",
+   "occurred_from": "2026-11-30T05:30:00-08:00",
+   "occurred_to": "2026-12-01T18:45:08-08:00",
+   "place": {
+    "address": "757 WESTWOOD PZ",
+    "kind": "building",
+    "lat": 34.065912663582,
+    "lon": -118.445274621639,
+    "name": "RRMC ER",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T18:45:08-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Missing person"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "AUDIBLE ALARM"
+   ],
+   "disposition": "REPORT TAKEN",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068683",
+   "occurred_from": "2026-12-01T18:29:41-08:00",
+   "occurred_to": "2026-12-01T18:29:41-08:00",
+   "place": {
+    "address": "430 CHARLES E YOUNG DR W",
+    "kind": "building",
+    "lat": 34.0702828,
+    "lon": -118.4491604,
+    "name": "WASSERMAN FOOTBALL CENTER",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T18:29:41-08:00",
+   "sensitive": false,
+   "status": "unknown",
+   "title": "Audible alarm"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUBJECT REFUSING TO LEAVE"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068674",
+   "occurred_from": "2026-12-01T17:13:32-08:00",
+   "occurred_to": "2026-12-01T17:13:32-08:00",
+   "place": {
+    "address": "720 GAYLEY AVE",
+    "kind": "address",
+    "lat": 34.0650082,
+    "lon": -118.4480506,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T17:13:32-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": "26-2377",
+   "category": "admin",
+   "charges": [
+    "PROPERTY REPORT ONLY"
+   ],
+   "disposition": "OPEN CASE: TO BE ASSIGNED",
+   "disposition_date": "2026-12-01",
+   "hidden_default": true,
+   "id": "2026068671",
+   "occurred_from": "2026-12-01T17:00:00-08:00",
+   "occurred_to": "2026-12-01T17:00:00-08:00",
+   "place": {
+    "address": "10801 LE CONTE AVE",
+    "kind": "address",
+    "lat": 34.063770732289,
+    "lon": -118.442516881498,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T17:04:26-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Property report"
+  },
+  {
+   "case_id": null,
+   "category": "violent",
+   "charges": [
+    "ANNOYING/THREATENING PHONE CAL"
+   ],
+   "disposition": "REFERRED TO OUTSIDE AGENCY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068665",
+   "occurred_from": "2026-12-01T16:29:45-08:00",
+   "occurred_to": "2026-12-01T16:29:45-08:00",
+   "place": {
+    "address": "601 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.06788777535,
+    "lon": -118.445084717395,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T16:29:45-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Threats"
+  },
+  {
+   "case_id": null,
+   "category": "violent",
+   "charges": [
+    "BATTERY"
+   ],
+   "disposition": "FIELD INTERVIEWED",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068661",
+   "occurred_from": "2026-12-01T16:15:57-08:00",
+   "occurred_to": "2026-12-01T16:15:57-08:00",
+   "place": {
+    "address": "10995 LE CONTE AVE",
+    "kind": "address",
+    "lat": 34.063695392228,
+    "lon": -118.448293243025,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T16:15:57-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Battery"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "UNAUTHORIZED SUBJECTS"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068657",
+   "occurred_from": "2026-12-01T15:58:12-08:00",
+   "occurred_to": "2026-12-01T15:58:12-08:00",
+   "place": {
+    "address": "760 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.068180759362,
+    "lon": -118.444920974547,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T15:58:12-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Unauthorized people"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "FIRE ALARM"
+   ],
+   "disposition": "REPORT TAKEN",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068656",
+   "occurred_from": "2026-12-01T15:52:33-08:00",
+   "occurred_to": "2026-12-01T15:52:33-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T15:52:33-08:00",
+   "sensitive": false,
+   "status": "unknown",
+   "title": "Fire alarm"
+  },
+  {
+   "case_id": "26-2375",
+   "category": "theft",
+   "charges": [
+    "OBTAIN MONEY/ETC BY FALSE PRETENSES (OVER $950)"
+   ],
+   "disposition": "OPEN CASE: TO BE ASSIGNED",
+   "disposition_date": "2026-12-02",
+   "hidden_default": false,
+   "id": "2026068648",
+   "occurred_from": "2026-11-23T09:30:00-08:00",
+   "occurred_to": "2026-11-23T12:48:00-08:00",
+   "place": {
+    "address": "350 DE NEVE DRIVE",
+    "kind": "building",
+    "lat": 34.071337768433,
+    "lon": -118.451920170846,
+    "name": "SPROUL HALL",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T15:03:37-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Fraud"
+  },
+  {
+   "case_id": null,
+   "category": "vandalism",
+   "charges": [
+    "VANDALISM"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068643",
+   "occurred_from": "2026-12-01T14:11:56-08:00",
+   "occurred_to": "2026-12-01T14:11:56-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T14:11:56-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Vandalism"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUBJECT REFUSING TO LEAVE"
+   ],
+   "disposition": "WARNED OR ADVISED",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068633",
+   "occurred_from": "2026-12-01T12:33:38-08:00",
+   "occurred_to": "2026-12-01T12:33:38-08:00",
+   "place": {
+    "address": "757 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.065912663582,
+    "lon": -118.445274621639,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T12:33:38-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": "26-2374",
+   "category": "theft",
+   "charges": [
+    "GRAND THEFT REPORT"
+   ],
+   "disposition": "OPEN CASE: TO BE ASSIGNED",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068632",
+   "occurred_from": "2026-12-01T12:24:06-08:00",
+   "occurred_to": "2026-12-01T12:24:06-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T12:24:06-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Theft"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "FIRE INVESTIGATION"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068631",
+   "occurred_from": "2026-12-01T12:20:47-08:00",
+   "occurred_to": "2026-12-01T12:20:47-08:00",
+   "place": {
+    "address": "555 WESTWOOD PZ",
+    "kind": "building",
+    "lat": 34.068268713913,
+    "lon": -118.445052132064,
+    "name": "PARKING STRUCTURE 8",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T12:20:47-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Fire investigation"
+  },
+  {
+   "case_id": "26-2372",
+   "category": "vandalism",
+   "charges": [
+    "VANDALISM:DEFACE PROPERTY"
+   ],
+   "disposition": "OPEN CASE: TO BE ASSIGNED",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068626",
+   "occurred_from": "2026-12-01T10:45:00-08:00",
+   "occurred_to": "2026-12-01T10:45:00-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T11:24:00-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Vandalism"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "FIRE ALARM"
+   ],
+   "disposition": "REPORT TAKEN",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068625",
+   "occurred_from": "2026-12-01T11:15:48-08:00",
+   "occurred_to": "2026-12-01T11:15:48-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T11:15:48-08:00",
+   "sensitive": false,
+   "status": "unknown",
+   "title": "Fire alarm"
+  },
+  {
+   "case_id": "26-2371",
+   "category": "theft",
+   "charges": [
+    "GRAND THEFT - FROM BUILDINGS"
+   ],
+   "disposition": "OPEN CASE: TO BE ASSIGNED",
+   "disposition_date": "2026-12-02",
+   "hidden_default": false,
+   "id": "2026068624",
+   "occurred_from": "2026-08-28T13:04:00-07:00",
+   "occurred_to": "2026-11-25T00:00:00-08:00",
+   "place": {
+    "address": "1250 16TH ST",
+    "kind": "building",
+    "lat": 34.027579308024,
+    "lon": -118.486185163843,
+    "name": "UCLA SANTA MONICA HOSPITAL",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T11:14:51-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Theft"
+  },
+  {
+   "case_id": null,
+   "category": "theft",
+   "charges": [
+    "PETTY THEFT REPORT"
+   ],
+   "disposition": "CANCELLED BY REPORTING PARTY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068623",
+   "occurred_from": "2026-12-01T11:03:33-08:00",
+   "occurred_to": "2026-12-01T11:03:33-08:00",
+   "place": {
+    "address": "1250 16TH ST",
+    "kind": "address",
+    "lat": 34.027579308024,
+    "lon": -118.486185163843,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T11:03:33-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Theft"
+  },
+  {
+   "case_id": "26-2373",
+   "category": "other",
+   "charges": [
+    "MISSING PERSON REPORT"
+   ],
+   "disposition": "OPEN CASE: TO BE ASSIGNED",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068620",
+   "occurred_from": "2026-11-27T03:14:00-08:00",
+   "occurred_to": "2026-12-01T10:15:00-08:00",
+   "place": {
+    "address": "405 HILGARD AVE",
+    "kind": "building",
+    "lat": 34.075170568964,
+    "lon": -118.438492667163,
+    "name": "UCLA",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T10:15:03-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Missing person"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUSPICIOUS CIRCUMSTANCES"
+   ],
+   "disposition": "CANCELLED BY AUTHORIZED PARTY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068615",
+   "occurred_from": "2026-12-01T09:24:26-08:00",
+   "occurred_to": "2026-12-01T09:24:26-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T09:24:26-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Suspicious activity"
+  },
+  {
+   "case_id": "26-2370",
+   "category": "admin",
+   "charges": [
+    "FOLLOW UP INVESTIGATION"
+   ],
+   "disposition": "CANCELLED REPORT",
+   "disposition_date": "2026-12-01",
+   "hidden_default": true,
+   "id": "2026068611",
+   "occurred_from": "2026-12-01T09:09:02-08:00",
+   "occurred_to": "2026-12-01T09:09:03-08:00",
+   "place": {
+    "address": "N/A",
+    "kind": "building",
+    "lat": 34.063695392228,
+    "lon": -118.448293243025,
+    "name": "GAYLEY HEIGHTS APARTMENTS",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T09:09:03-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Investigation"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "FIRE ALARM"
+   ],
+   "disposition": "REPORT TAKEN",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068589",
+   "occurred_from": "2026-12-01T07:55:41-08:00",
+   "occurred_to": "2026-12-01T07:55:41-08:00",
+   "place": {
+    "address": "510 LANDFAIR AVE",
+    "kind": "building",
+    "lat": 34.068472250122,
+    "lon": -118.450883264922,
+    "name": "LANDFAIR VISTA",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T07:55:41-08:00",
+   "sensitive": false,
+   "status": "unknown",
+   "title": "Fire alarm"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUBJECT REFUSING TO LEAVE"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068583",
+   "occurred_from": "2026-12-01T06:48:30-08:00",
+   "occurred_to": "2026-12-01T06:48:30-08:00",
+   "place": {
+    "address": "757 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.065912663582,
+    "lon": -118.445274621639,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T06:48:30-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "FIRE ALARM"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068573",
+   "occurred_from": "2026-12-01T05:27:40-08:00",
+   "occurred_to": "2026-12-01T05:27:40-08:00",
+   "place": {
+    "address": "1000-BLOCK VETERAN AVE",
+    "kind": "block",
+    "lat": 34.06065099584,
+    "lon": -118.449944257279,
+    "name": null,
+    "radius_m": 80
+   },
+   "reported_at": "2026-12-01T05:27:40-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Fire alarm"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "FIRE ALARM"
+   ],
+   "disposition": "REPORT TAKEN",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068572",
+   "occurred_from": "2026-12-01T05:26:03-08:00",
+   "occurred_to": "2026-12-01T05:26:03-08:00",
+   "place": {
+    "address": "1040 VETERAN AVE",
+    "kind": "building",
+    "lat": 34.060706852279,
+    "lon": -118.44998836277,
+    "name": "SCIENCE AND TECHNOLOGY RESEARCH BUILDING",
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T05:26:03-08:00",
+   "sensitive": false,
+   "status": "unknown",
+   "title": "Fire alarm"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "BURGLARY ALARM"
+   ],
+   "disposition": "CANCELLED BY REPORTING PARTY",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068570",
+   "occurred_from": "2026-12-01T05:22:34-08:00",
+   "occurred_to": "2026-12-01T05:22:34-08:00",
+   "place": {
+    "address": "10800-BLOCK LE CONTE AVE",
+    "kind": "block",
+    "lat": 34.063638596413,
+    "lon": -118.443651979644,
+    "name": null,
+    "radius_m": 80
+   },
+   "reported_at": "2026-12-01T05:22:34-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Burglar alarm"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "BURGLARY ALARM"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068566",
+   "occurred_from": "2026-12-01T02:03:41-08:00",
+   "occurred_to": "2026-12-01T02:03:41-08:00",
+   "place": {
+    "address": "600-BLOCK CHARLES E YOUNG DR S",
+    "kind": "block",
+    "lat": 34.0667126,
+    "lon": -118.4436774,
+    "name": null,
+    "radius_m": 80
+   },
+   "reported_at": "2026-12-01T02:03:41-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Burglar alarm"
+  },
+  {
+   "case_id": null,
+   "category": "vehicle",
+   "charges": [
+    "TRAFFIC COLLISION INJURIES"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068562",
+   "occurred_from": "2026-12-01T00:44:52-08:00",
+   "occurred_to": "2026-12-01T00:44:52-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T00:44:52-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Traffic collision"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "BURGLARY ALARM"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068558",
+   "occurred_from": "2026-12-01T00:22:58-08:00",
+   "occurred_to": "2026-12-01T00:22:58-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-12-01T00:22:58-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Burglar alarm"
+  },
+  {
+   "case_id": null,
+   "category": "sexual",
+   "charges": [],
+   "disposition": "UNABLE TO LOCATE",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "s416c441922b334",
+   "occurred_from": null,
+   "occurred_to": null,
+   "place": {
+    "kind": "area",
+    "lat": 34.0689,
+    "lon": -118.4452,
+    "radius_m": 400
+   },
+   "reported_at": "2026-12-01T00:00:00-08:00",
+   "sensitive": true,
+   "status": "closed",
+   "title": "Sensitive report"
+  },
+  {
+   "case_id": null,
+   "category": "mental_medical",
+   "charges": [],
+   "disposition": "OPEN CASE: TO BE ASSIGNED",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "s7d934638961e8d",
+   "occurred_from": null,
+   "occurred_to": null,
+   "place": {
+    "kind": "area",
+    "lat": 34.0689,
+    "lon": -118.4452,
+    "radius_m": 400
+   },
+   "reported_at": "2026-12-01T00:00:00-08:00",
+   "sensitive": true,
+   "status": "open",
+   "title": "Sensitive report"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUSPICIOUS CIRCUMSTANCES"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068548",
+   "occurred_from": "2026-11-30T23:43:04-08:00",
+   "occurred_to": "2026-11-30T23:43:04-08:00",
+   "place": {
+    "address": "3140 SAWTELLE BLVD",
+    "kind": "address",
+    "lat": 34.024754175186,
+    "lon": -118.430149187418,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T23:43:04-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Suspicious activity"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "UNAUTHORIZED SUBJECTS"
+   ],
+   "disposition": "WARNED OR ADVISED",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068541",
+   "occurred_from": "2026-11-30T22:58:20-08:00",
+   "occurred_to": "2026-11-30T22:58:20-08:00",
+   "place": {
+    "address": "601 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.06788777535,
+    "lon": -118.445084717395,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T22:58:20-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Unauthorized people"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUBJECT REFUSING TO LEAVE"
+   ],
+   "disposition": "WARNED OR ADVISED",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068540",
+   "occurred_from": "2026-11-30T22:54:00-08:00",
+   "occurred_to": "2026-11-30T22:54:00-08:00",
+   "place": {
+    "address": "757 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.065912663582,
+    "lon": -118.445274621639,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T22:54:00-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUBJECT REFUSING TO LEAVE"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068520",
+   "occurred_from": "2026-11-30T20:39:10-08:00",
+   "occurred_to": "2026-11-30T20:39:10-08:00",
+   "place": {
+    "address": "200 MEDICAL PZ",
+    "kind": "address",
+    "lat": 34.064844124265,
+    "lon": -118.445809063469,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T20:39:10-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": "26-2369",
+   "category": "violent",
+   "charges": [
+    "BATTERY:SPOUSE/EX SPOUSE/DATE/ETC",
+    "DISORDERLY CONDUCT:ALCOHOL"
+   ],
+   "disposition": "CLOSED: SUBJECT ARRESTED",
+   "disposition_date": "2026-12-02",
+   "hidden_default": false,
+   "id": "2026068504",
+   "occurred_from": "2026-09-30T19:25:00-07:00",
+   "occurred_to": "2026-09-30T19:31:00-07:00",
+   "place": {
+    "address": "270 DE NEVE DR",
+    "kind": "address",
+    "lat": 34.074407788029,
+    "lon": -118.453211304328,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T19:31:37-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Battery"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUSPICIOUS PACKAGE"
+   ],
+   "disposition": "UNABLE TO LOCATE",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068470",
+   "occurred_from": "2026-11-30T14:59:28-08:00",
+   "occurred_to": "2026-11-30T14:59:28-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T14:59:28-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Suspicious activity"
+  },
+  {
+   "case_id": "26-2368",
+   "category": "violent",
+   "charges": [
+    "THREATEN CRIME W/INTENT TO TERRORIZE"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068467",
+   "occurred_from": "2026-11-30T14:15:00-08:00",
+   "occurred_to": "2026-11-30T14:41:00-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T14:41:55-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Threats"
+  },
+  {
+   "case_id": "26-2367",
+   "category": "theft",
+   "charges": [
+    "PETTY THEFT - FROM BUILDINGS"
+   ],
+   "disposition": "VICTIM NOT DESIROUS OF REPORT",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068458",
+   "occurred_from": "2026-11-24T16:00:00-08:00",
+   "occurred_to": "2026-11-30T07:50:00-08:00",
+   "place": {
+    "address": "714 TIVERTON AVE",
+    "kind": "building",
+    "lat": 34.0610427,
+    "lon": -118.4431012,
+    "name": "SCHOOL OF DENTISTRY",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T13:38:41-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Theft"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "SMELL OF GAS"
+   ],
+   "disposition": "REPORT TAKEN",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068456",
+   "occurred_from": "2026-11-30T13:23:17-08:00",
+   "occurred_to": "2026-11-30T13:23:17-08:00",
+   "place": {
+    "address": "607 CHARLES E YOUNG DR E",
+    "kind": "building",
+    "lat": 34.0709741,
+    "lon": -118.4396451,
+    "name": "YOUNG HALL",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T13:23:17-08:00",
+   "sensitive": false,
+   "status": "unknown",
+   "title": "Gas smell reported"
+  },
+  {
+   "case_id": "26-2366",
+   "category": "theft",
+   "charges": [
+    "PETTY THEFT - FROM BUILDINGS"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068449",
+   "occurred_from": "2025-02-28T14:38:00-08:00",
+   "occurred_to": "2025-02-28T14:38:00-08:00",
+   "place": {
+    "address": "1500 GRANVILLE AVE",
+    "kind": "building",
+    "lat": 34.042821643725,
+    "lon": -118.458038587088,
+    "name": "BOULEVARD APARTMENTS",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T12:37:59-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Theft"
+  },
+  {
+   "case_id": "26-2365",
+   "category": "vehicle",
+   "charges": [
+    "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068447",
+   "occurred_from": "2026-11-25T14:00:00-08:00",
+   "occurred_to": "2026-11-30T12:16:00-08:00",
+   "place": {
+    "address": "351 CHARLES E YOUNG DRIVE WEST",
+    "kind": "building",
+    "lat": 34.072975098267,
+    "lon": -118.439705519515,
+    "name": "BIRCH HEIGHTS",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T12:12:44-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Vehicle theft"
+  },
+  {
+   "case_id": null,
+   "category": "admin",
+   "charges": [
+    "INVESTIGATION"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068441",
+   "occurred_from": "2026-11-30T11:46:50-08:00",
+   "occurred_to": "2026-11-30T11:46:50-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T11:46:50-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Investigation"
+  },
+  {
+   "case_id": "26-2364",
+   "category": "vehicle",
+   "charges": [
+    "VEHICLE TOW REPORT"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068422",
+   "occurred_from": "2026-11-30T00:00:00-08:00",
+   "occurred_to": "2026-11-30T00:00:00-08:00",
+   "place": {
+    "address": "602 CHARLES E YOUNG DR E",
+    "kind": "building",
+    "lat": 34.0695409,
+    "lon": -118.4402402,
+    "name": "PARKING STRUCTURE 2",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T10:11:12-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Vehicle towed"
+  },
+  {
+   "case_id": "26-2363",
+   "category": "burglary",
+   "charges": [
+    "BURGLARY"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068408",
+   "occurred_from": "2026-11-19T00:00:00-08:00",
+   "occurred_to": "2026-11-30T08:40:00-08:00",
+   "place": {
+    "address": "760 WESTWOOD PZ",
+    "kind": "building",
+    "lat": 34.068180759362,
+    "lon": -118.444920974547,
+    "name": "SEMEL INSTITUTE",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T08:54:18-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Burglary"
+  },
+  {
+   "case_id": "26-2362",
+   "category": "burglary",
+   "charges": [
+    "BURGLARY"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068403",
+   "occurred_from": "2026-11-25T14:00:00-08:00",
+   "occurred_to": "2026-11-30T07:30:00-08:00",
+   "place": {
+    "address": "10833 LE CONTE AVE",
+    "kind": "building",
+    "lat": 34.063756191608,
+    "lon": -118.443410092442,
+    "name": "CENTER FOR HEALTH SCIENCES",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T08:39:12-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Burglary"
+  },
+  {
+   "case_id": "26-2361",
+   "category": "suspicious",
+   "charges": [
+    "SUSPICIOUS CIRCUMSTANCES"
+   ],
+   "disposition": "CANCELLED REPORT",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068394",
+   "occurred_from": "2026-11-30T23:29:40-08:00",
+   "occurred_to": "2026-11-30T23:29:41-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T06:00:24-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Suspicious activity"
+  },
+  {
+   "case_id": "26-2360",
+   "category": "burglary",
+   "charges": [
+    "BURGLARY",
+    "VANDALISM ($400 OR MORE)",
+    "WARRANT ARREST"
+   ],
+   "disposition": "CLOSED: SUBJECT ARRESTED",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068388",
+   "occurred_from": "2026-11-30T04:20:00-08:00",
+   "occurred_to": "2026-11-30T04:20:00-08:00",
+   "place": {
+    "address": "900-BLOCK WESTWOOD BLVD",
+    "kind": "block",
+    "lat": 34.062868958239,
+    "lon": -118.445222263,
+    "name": null,
+    "radius_m": 80
+   },
+   "reported_at": "2026-11-30T04:26:37-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Burglary"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUBJECT REFUSING TO LEAVE"
+   ],
+   "disposition": "CANCELLED BY REPORTING PARTY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068386",
+   "occurred_from": "2026-11-30T04:15:57-08:00",
+   "occurred_to": "2026-11-30T04:15:57-08:00",
+   "place": {
+    "address": "10995 LE CONTE AVE",
+    "kind": "address",
+    "lat": 34.063695392228,
+    "lon": -118.448293243025,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T04:15:57-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": "26-2359",
+   "category": "vehicle",
+   "charges": [
+    "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT",
+    "POSSESS CONTROLLED SUBSTANCE",
+    "PARAPHERNALIA - POSSESS UNLAWFUL",
+    "OBSTRUCT/RESIST/ETC PUBLIC/P OFFICER/EMT"
+   ],
+   "disposition": "CLOSED: SUBJECT ARRESTED",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068383",
+   "occurred_from": "2026-11-30T02:36:00-08:00",
+   "occurred_to": "2026-11-30T02:36:00-08:00",
+   "place": {
+    "address": "920 WEYBURN PL",
+    "kind": "building",
+    "lat": 34.0619854,
+    "lon": -118.4487832,
+    "name": "LAUREL",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T02:36:50-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Vehicle theft"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "UNAUTHORIZED SUBJECTS"
+   ],
+   "disposition": "WARNED OR ADVISED",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068377",
+   "occurred_from": "2026-11-30T00:57:09-08:00",
+   "occurred_to": "2026-11-30T00:57:09-08:00",
+   "place": {
+    "address": "10995 LE CONTE AVE",
+    "kind": "address",
+    "lat": 34.063695392228,
+    "lon": -118.448293243025,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T00:57:09-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Unauthorized people"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "BURGLARY ALARM"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068370",
+   "occurred_from": "2026-11-30T00:04:15-08:00",
+   "occurred_to": "2026-11-30T00:04:15-08:00",
+   "place": {
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-30T00:04:15-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Burglar alarm"
+  },
+  {
+   "case_id": null,
+   "category": "sexual",
+   "charges": [],
+   "disposition": "REFERRED TO OUTSIDE AGENCY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "s13eceaf72453af",
+   "occurred_from": null,
+   "occurred_to": null,
+   "place": {
+    "kind": "area",
+    "lat": 34.0689,
+    "lon": -118.4452,
+    "radius_m": 400
+   },
+   "reported_at": "2026-11-30T00:00:00-08:00",
+   "sensitive": true,
+   "status": "closed",
+   "title": "Sensitive report"
+  },
+  {
+   "case_id": null,
+   "category": "mental_medical",
+   "charges": [],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "s8b5dd0b628c83d",
+   "occurred_from": null,
+   "occurred_to": null,
+   "place": {
+    "kind": "area",
+    "lat": 34.0689,
+    "lon": -118.4452,
+    "radius_m": 400
+   },
+   "reported_at": "2026-11-30T00:00:00-08:00",
+   "sensitive": true,
+   "status": "closed",
+   "title": "Sensitive report"
+  },
+  {
+   "case_id": "26-2357",
+   "category": "theft",
+   "charges": [
+    "PETTY THEFT - OTHER"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068298",
+   "occurred_from": "2026-11-29T16:16:00-08:00",
+   "occurred_to": "2026-11-29T18:30:00-08:00",
+   "place": {
+    "address": "100 MEDICAL PZ",
+    "kind": "building",
+    "lat": 34.065127970185,
+    "lon": -118.445827971787,
+    "name": "MEDICAL PLAZA 100 MANOUKIAN MEDICAL BLDG",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T19:38:06-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Theft"
+  },
+  {
+   "case_id": "26-2356",
+   "category": "vehicle",
+   "charges": [
+    "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068295",
+   "occurred_from": "2026-10-22T15:30:00-07:00",
+   "occurred_to": "2026-10-22T18:30:00-07:00",
+   "place": {
+    "address": "430 KELTON AVE",
+    "kind": "address",
+    "lat": 34.069720624473,
+    "lon": -118.453744097794,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T19:23:45-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Vehicle theft"
+  },
+  {
+   "case_id": "26-2355",
+   "category": "vehicle",
+   "charges": [
+    "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068292",
+   "occurred_from": "2026-11-23T12:30:00-08:00",
+   "occurred_to": "2026-11-23T20:30:00-08:00",
+   "place": {
+    "address": "670 KELTON AVE",
+    "kind": "building",
+    "lat": 34.064872569462,
+    "lon": -118.452700697456,
+    "name": "ROBERTS HALL",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T19:16:49-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Vehicle theft"
+  },
+  {
+   "case_id": "26-2354",
+   "category": "theft",
+   "charges": [
+    "PETTY THEFT - MAIL OR PACKAGE"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068289",
+   "occurred_from": "2026-10-23T13:29:00-07:00",
+   "occurred_to": "2026-11-29T18:35:00-08:00",
+   "place": {
+    "address": "10995 LE CONTE AVE",
+    "kind": "building",
+    "lat": 34.063695392228,
+    "lon": -118.448293243025,
+    "name": "GAYLEY HEIGHTS APARTMENTS",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T18:48:54-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Theft"
+  },
+  {
+   "case_id": null,
+   "category": "vehicle",
+   "charges": [
+    "TRAFFIC COLLISION INJURIES"
+   ],
+   "disposition": "INFORMATION ONLY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068259",
+   "occurred_from": "2026-11-29T15:26:59-08:00",
+   "occurred_to": "2026-11-29T15:26:59-08:00",
+   "place": {
+    "address": "10982 ROEBLING AVE",
+    "kind": "address",
+    "lat": 34.064746621301,
+    "lon": -118.449621337771,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T15:26:59-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Traffic collision"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "BURGLARY ALARM"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026068247",
+   "occurred_from": "2026-11-29T14:35:54-08:00",
+   "occurred_to": "2026-11-29T14:35:54-08:00",
+   "place": {
+    "address": "200-BLOCK MEDICAL PZ",
+    "kind": "block",
+    "lat": 34.06485190174,
+    "lon": -118.445582619579,
+    "name": null,
+    "radius_m": 80
+   },
+   "reported_at": "2026-11-29T14:35:54-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Burglar alarm"
+  },
+  {
+   "case_id": "26-2353",
+   "category": "theft",
+   "charges": [
+    "PETTY THEFT - MAIL OR PACKAGE"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "2026068245",
+   "occurred_from": "2026-11-28T14:43:00-08:00",
+   "occurred_to": "2026-11-29T12:30:00-08:00",
+   "place": {
+    "address": "10995 LE CONTE AVE",
+    "kind": "building",
+    "lat": 34.063695392228,
+    "lon": -118.448293243025,
+    "name": "GAYLEY HEIGHTS APARTMENTS",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T14:03:47-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Theft"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "DISTURBING THE PEACE"
+   ],
+   "disposition": "REFERRED TO OUTSIDE AGENCY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068230",
+   "occurred_from": "2026-11-29T11:42:41-08:00",
+   "occurred_to": "2026-11-29T11:42:41-08:00",
+   "place": {
+    "address": "922 GAYLEY AVE",
+    "kind": "address",
+    "lat": 34.063307486006,
+    "lon": -118.448204499334,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T11:42:41-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Disturbance"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "UNAUTHORIZED SUBJECTS"
+   ],
+   "disposition": "WARNED OR ADVISED",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068228",
+   "occurred_from": "2026-11-29T11:37:47-08:00",
+   "occurred_to": "2026-11-29T11:37:47-08:00",
+   "place": {
+    "address": "LE CONTE AVE/HILGARD AVE",
+    "kind": "address",
+    "lat": 34.0645201,
+    "lon": -118.440863,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T11:37:47-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Unauthorized people"
+  },
+  {
+   "case_id": null,
+   "category": "other",
+   "charges": [
+    "ARSON"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068212",
+   "occurred_from": "2026-11-29T10:02:31-08:00",
+   "occurred_to": "2026-11-29T10:02:31-08:00",
+   "place": {
+    "address": "1001 GAYLEY AVE",
+    "kind": "address",
+    "lat": 34.061881087405,
+    "lon": -118.447993077291,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T10:02:31-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Arson"
+  },
+  {
+   "case_id": null,
+   "category": "other",
+   "charges": [
+    "ARSON"
+   ],
+   "disposition": "REPORT TAKEN",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068211",
+   "occurred_from": "2026-11-29T10:00:23-08:00",
+   "occurred_to": "2026-11-29T10:00:23-08:00",
+   "place": {
+    "address": "1001 GAYLEY AVE",
+    "kind": "building",
+    "lat": 34.061881087405,
+    "lon": -118.447993077291,
+    "name": "DUNKIN`",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T10:00:23-08:00",
+   "sensitive": false,
+   "status": "unknown",
+   "title": "Arson"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "DISTURBING THE PEACE"
+   ],
+   "disposition": "UNABLE TO LOCATE",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068210",
+   "occurred_from": "2026-11-29T09:54:21-08:00",
+   "occurred_to": "2026-11-29T09:54:21-08:00",
+   "place": {
+    "address": "LE CONTE AVE/HILGARD AVE",
+    "kind": "address",
+    "lat": 34.0645201,
+    "lon": -118.440863,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T09:54:21-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Disturbance"
+  },
+  {
+   "case_id": null,
+   "category": "other",
+   "charges": [
+    "MISSING PERSON(S)"
+   ],
+   "disposition": "CANCELLED BY REPORTING PARTY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068183",
+   "occurred_from": "2026-11-29T08:20:58-08:00",
+   "occurred_to": "2026-11-29T08:20:58-08:00",
+   "place": {
+    "address": "757 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.065912663582,
+    "lon": -118.445274621639,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-29T08:20:58-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Missing person"
+  },
+  {
+   "case_id": null,
+   "category": "mental_medical",
+   "charges": [],
+   "disposition": "INFORMATION ONLY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "sa106678e1408cc",
+   "occurred_from": null,
+   "occurred_to": null,
+   "place": {
+    "kind": "area",
+    "lat": 34.0689,
+    "lon": -118.4452,
+    "radius_m": 400
+   },
+   "reported_at": "2026-11-29T00:00:00-08:00",
+   "sensitive": true,
+   "status": "closed",
+   "title": "Sensitive report"
+  },
+  {
+   "case_id": "26-2351",
+   "category": "admin",
+   "charges": [
+    "PROPERTY REPORT ONLY"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": "2026-11-30",
+   "hidden_default": true,
+   "id": "2026068129",
+   "occurred_from": "2026-11-28T20:24:59-08:00",
+   "occurred_to": "2026-11-28T20:25:00-08:00",
+   "place": {
+    "address": "1249 MIDVALE AVE/ASHTON AVE",
+    "kind": "address",
+    "lat": 34.056923177962,
+    "lon": -118.444811755347,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-28T20:25:36-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Property report"
+  },
+  {
+   "case_id": "26-2350",
+   "category": "vehicle",
+   "charges": [
+    "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
+   "hidden_default": false,
+   "id": "2026068128",
+   "occurred_from": "2026-11-28T18:50:00-08:00",
+   "occurred_to": "2026-11-28T19:05:00-08:00",
+   "place": {
+    "address": "10861 WEYBURN AVE",
+    "kind": "building",
+    "lat": 34.062171129373,
+    "lon": -118.442861501799,
+    "name": "TARGET",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-28T20:22:26-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Vehicle theft"
+  },
+  {
+   "case_id": "26-2349",
+   "category": "vehicle",
+   "charges": [
+    "VEHICLE TOW REPORT"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": "2026-11-30",
+   "hidden_default": false,
+   "id": "2026068126",
+   "occurred_from": "2026-11-28T20:16:00-08:00",
+   "occurred_to": "2026-11-28T20:16:00-08:00",
+   "place": {
+    "address": "999 GAYLEY AVE/WEYBURN AVE",
+    "kind": "address",
+    "lat": 34.061997275268,
+    "lon": -118.448064481846,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-28T20:09:32-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Vehicle towed"
+  },
+  {
+   "case_id": "26-2348",
+   "category": "vehicle",
+   "charges": [
+    "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT",
+    "VANDALISM:DAMAGE PROPERTY"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
+   "hidden_default": false,
+   "id": "2026068093",
+   "occurred_from": "2026-11-28T06:30:00-08:00",
+   "occurred_to": "2026-11-28T18:26:00-08:00",
+   "place": {
+    "address": "101 WESTWOOD PLAZA",
+    "kind": "building",
+    "lat": 34.0735751,
+    "lon": -118.4451679,
+    "name": "INTRAMURAL FIELD",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-28T18:26:48-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Vehicle theft"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUBJECT REFUSING TO LEAVE"
+   ],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026068049",
+   "occurred_from": "2026-11-28T13:44:17-08:00",
+   "occurred_to": "2026-11-28T13:44:17-08:00",
+   "place": {
+    "address": "757 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.065912663582,
+    "lon": -118.445274621639,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-28T13:44:17-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": "26-2346",
+   "category": "theft",
+   "charges": [
+    "SHOPLIFTING"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
+   "hidden_default": false,
+   "id": "2026068044",
+   "occurred_from": "2026-11-28T12:36:00-08:00",
+   "occurred_to": "2026-11-28T12:47:00-08:00",
+   "place": {
+    "address": "308 WESTWOOD PZ",
+    "kind": "building",
+    "lat": 34.073763709947,
+    "lon": -118.445122485249,
+    "name": "ACKERMAN UNION",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-28T12:52:17-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Shoplifting"
+  },
+  {
+   "case_id": "26-2347",
+   "category": "admin",
+   "charges": [
+    "MISCELLANEOUS INCIDENT REPORT"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": "2026-11-30",
+   "hidden_default": true,
+   "id": "2026068035",
+   "occurred_from": "2026-11-28T12:01:00-08:00",
+   "occurred_to": "2026-11-28T12:01:00-08:00",
+   "place": {
+    "address": "820 WESTWOOD PZ",
+    "kind": "building",
+    "lat": 34.063525859659,
+    "lon": -118.445210071328,
+    "name": "PARKING STRUCTURE 18",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-28T12:01:53-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Miscellaneous incident"
+  },
+  {
+   "case_id": "26-2345",
+   "category": "vehicle",
+   "charges": [
+    "VEHICLE TOW REPORT"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": "2026-11-30",
+   "hidden_default": false,
+   "id": "2026068023",
+   "occurred_from": "2026-11-28T10:52:20-08:00",
+   "occurred_to": "2026-11-28T10:52:21-08:00",
+   "place": {
+    "address": "555 WESTWOOD PZ",
+    "kind": "building",
+    "lat": 34.068268713913,
+    "lon": -118.445052132064,
+    "name": "PARKING STRUCTURE 8",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-28T10:52:21-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Vehicle towed"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "BURGLARY ALARM"
+   ],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026067982",
+   "occurred_from": "2026-11-28T09:40:54-08:00",
+   "occurred_to": "2026-11-28T09:40:54-08:00",
+   "place": {
+    "address": "10900-BLOCK WILSHIRE BLVD",
+    "kind": "block",
+    "lat": 34.058190997908,
+    "lon": -118.445833218812,
+    "name": null,
+    "radius_m": 80
+   },
+   "reported_at": "2026-11-28T09:40:54-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Burglar alarm"
+  },
+  {
+   "case_id": null,
+   "category": "mental_medical",
+   "charges": [],
+   "disposition": "NON-CRIMINAL MATTER",
+   "disposition_date": "2026-11-30",
+   "hidden_default": false,
+   "id": "sd47d14dbc95251",
+   "occurred_from": null,
+   "occurred_to": null,
+   "place": {
+    "kind": "area",
+    "lat": 34.0689,
+    "lon": -118.4452,
+    "radius_m": 400
+   },
+   "reported_at": "2026-11-28T00:00:00-08:00",
+   "sensitive": true,
+   "status": "closed",
+   "title": "Sensitive report"
+  },
+  {
+   "case_id": null,
+   "category": "mental_medical",
+   "charges": [],
+   "disposition": "INFORMATION ONLY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "sfeb6b24a440e80",
+   "occurred_from": null,
+   "occurred_to": null,
+   "place": {
+    "kind": "area",
+    "lat": 34.0689,
+    "lon": -118.4452,
+    "radius_m": 400
+   },
+   "reported_at": "2026-11-28T00:00:00-08:00",
+   "sensitive": true,
+   "status": "closed",
+   "title": "Sensitive report"
+  },
+  {
+   "case_id": null,
+   "category": "sexual",
+   "charges": [],
+   "disposition": "DETAIL HANDLED: NO REPORT",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "s6ae6be02e0211f",
+   "occurred_from": null,
+   "occurred_to": null,
+   "place": {
+    "kind": "area",
+    "lat": 34.0689,
+    "lon": -118.4452,
+    "radius_m": 400
+   },
+   "reported_at": "2026-11-28T00:00:00-08:00",
+   "sensitive": true,
+   "status": "closed",
+   "title": "Sensitive report"
+  },
+  {
+   "case_id": "26-2344",
+   "category": "drugs_alcohol",
+   "charges": [
+    "PARAPHERNALIA - POSSESS UNLAWFUL",
+    "WARRANT ARREST"
+   ],
+   "disposition": "CLOSED: SUBJECT ARRESTED",
+   "disposition_date": "2026-11-30",
+   "hidden_default": false,
+   "id": "2026067842",
+   "occurred_from": "2026-11-27T21:11:59-08:00",
+   "occurred_to": "2026-11-27T21:12:00-08:00",
+   "place": {
+    "address": "11299 MASSACHUSETTS AVE/SAWTELLE BLVD",
+    "kind": "address",
+    "lat": 34.047193961484,
+    "lon": -118.448944261388,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-27T19:22:36-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Drug paraphernalia"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUBJECT REFUSING TO LEAVE"
+   ],
+   "disposition": "CANCELLED BY REPORTING PARTY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026067824",
+   "occurred_from": "2026-11-27T17:55:01-08:00",
+   "occurred_to": "2026-11-27T17:55:01-08:00",
+   "place": {
+    "address": "757 WESTWOOD PZ",
+    "kind": "address",
+    "lat": 34.065912663582,
+    "lon": -118.445274621639,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-27T17:55:01-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": null,
+   "category": "suspicious",
+   "charges": [
+    "SUBJECT REFUSING TO LEAVE"
+   ],
+   "disposition": "CANCELLED BY REPORTING PARTY",
+   "disposition_date": null,
+   "hidden_default": false,
+   "id": "2026067798",
+   "occurred_from": "2026-11-27T15:57:20-08:00",
+   "occurred_to": "2026-11-27T15:57:20-08:00",
+   "place": {
+    "address": "900 WESTWOOD BLVD",
+    "kind": "address",
+    "lat": 34.063121612631,
+    "lon": -118.445217573895,
+    "name": null,
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-27T15:57:20-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Refusing to leave"
+  },
+  {
+   "case_id": null,
+   "category": "alarm_fire",
+   "charges": [
+    "BURGLARY ALARM"
+   ],
+   "disposition": "CANCELLED BY REPORTING PARTY",
+   "disposition_date": null,
+   "hidden_default": true,
+   "id": "2026067796",
+   "occurred_from": "2026-11-27T15:54:54-08:00",
+   "occurred_to": "2026-11-27T15:54:54-08:00",
+   "place": {
+    "address": "1500-BLOCK ARIZONA AVE",
+    "kind": "block",
+    "lat": 34.0267012,
+    "lon": -118.4855076,
+    "name": null,
+    "radius_m": 80
+   },
+   "reported_at": "2026-11-27T15:54:54-08:00",
+   "sensitive": false,
+   "status": "closed",
+   "title": "Burglar alarm"
+  },
+  {
+   "case_id": null,
    "category": "suspicious",
    "charges": [
     "SUSPICIOUS CIRCUMSTANCES"
@@ -49,6 +2450,31 @@
    "sensitive": false,
    "status": "closed",
    "title": "Unauthorized people"
+  },
+  {
+   "case_id": "26-2343",
+   "category": "vandalism",
+   "charges": [
+    "VANDALISM ($400 OR MORE)"
+   ],
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
+   "hidden_default": false,
+   "id": "2026067759",
+   "occurred_from": "2026-11-24T22:14:00-08:00",
+   "occurred_to": "2026-11-27T10:00:00-08:00",
+   "place": {
+    "address": "430 CHARLES E YOUNG DR W",
+    "kind": "building",
+    "lat": 34.0702828,
+    "lon": -118.4491604,
+    "name": "WASSERMAN FOOTBALL CENTER",
+    "radius_m": 0
+   },
+   "reported_at": "2026-11-27T10:34:56-08:00",
+   "sensitive": false,
+   "status": "open",
+   "title": "Vandalism"
   },
   {
    "case_id": null,
@@ -102,28 +2528,28 @@
   },
   {
    "case_id": "26-2342",
-   "category": "admin",
+   "category": "suspicious",
    "charges": [
-    "PEDESTRIAN STOP"
+    "NONSTUDENT REFUSE TO LEAVE CAMPUS"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": null,
-   "hidden_default": true,
+   "disposition": "CLOSED: SUBJECT ARRESTED",
+   "disposition_date": "2026-11-30",
+   "hidden_default": false,
    "id": "2026067718",
-   "occurred_from": "2026-11-27T04:15:10-08:00",
-   "occurred_to": "2026-11-27T04:15:10-08:00",
+   "occurred_from": "2026-11-27T04:15:00-08:00",
+   "occurred_to": "2026-11-27T04:15:00-08:00",
    "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
+    "address": "308 PORTOLA PLAZA",
+    "kind": "address",
+    "lat": 34.0729843,
+    "lon": -118.4396466,
     "name": null,
     "radius_m": 0
    },
    "reported_at": "2026-11-27T04:15:10-08:00",
    "sensitive": false,
-   "status": "open",
-   "title": "Stop"
+   "status": "closed",
+   "title": "Refusing to leave"
   },
   {
    "case_id": null,
@@ -204,14 +2630,14 @@
    "case_id": "26-2341",
    "category": "vehicle",
    "charges": [
-    "GRAND THEFT AUTO"
+    "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": null,
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067656",
-   "occurred_from": "2026-11-26T16:40:01-08:00",
-   "occurred_to": "2026-11-26T16:40:01-08:00",
+   "occurred_from": "2026-11-25T22:20:00-08:00",
+   "occurred_to": "2026-11-26T16:30:00-08:00",
    "place": {
     "address": "10947 ROEBLING AVE",
     "kind": "address",
@@ -231,8 +2657,8 @@
    "charges": [
     "PETTY THEFT - BICYCLES"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": "2026-11-26",
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067654",
    "occurred_from": "2026-11-26T14:00:00-08:00",
@@ -249,31 +2675,6 @@
    "sensitive": false,
    "status": "open",
    "title": "Theft"
-  },
-  {
-   "case_id": "26-2339",
-   "category": "admin",
-   "charges": [
-    "TRAFFIC STOP"
-   ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026067645",
-   "occurred_from": "2026-11-26T13:27:32-08:00",
-   "occurred_to": "2026-11-26T13:27:32-08:00",
-   "place": {
-    "address": "11700 IDAHO AVE",
-    "kind": "address",
-    "lat": 34.041943997399,
-    "lon": -118.456010554196,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-11-26T13:27:32-08:00",
-   "sensitive": false,
-   "status": "open",
-   "title": "Stop"
   },
   {
    "case_id": null,
@@ -304,25 +2705,26 @@
    "case_id": "26-2338",
    "category": "suspicious",
    "charges": [
-    "SUBJECT REFUSING TO LEAVE"
+    "TRESPASS:REFUSE TO LEAVE PUBLIC BUILDING",
+    "NONSTUDENT REFUSE TO LEAVE CAMPUS"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": null,
+   "disposition": "CLOSED: SUBJECT ARRESTED",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067613",
-   "occurred_from": "2026-11-26T05:46:49-08:00",
-   "occurred_to": "2026-11-26T05:46:49-08:00",
+   "occurred_from": "2026-11-26T05:55:00-08:00",
+   "occurred_to": "2026-11-26T05:55:00-08:00",
    "place": {
-    "address": "757 WESTWOOD PZ",
-    "kind": "building",
-    "lat": 34.065912663582,
-    "lon": -118.445274621639,
-    "name": "RONALD REAGAN UCLA MEDICAL CENTER",
+    "address": "800 WESTWOOD BLVD",
+    "kind": "address",
+    "lat": 34.063642808597,
+    "lon": -118.445253231952,
+    "name": null,
     "radius_m": 0
    },
    "reported_at": "2026-11-26T05:46:49-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Refusing to leave"
   },
   {
@@ -331,8 +2733,8 @@
    "charges": [
     "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": "2026-11-26",
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067610",
    "occurred_from": "2026-11-25T05:00:00-08:00",
@@ -381,8 +2783,8 @@
    "charges": [
     "WARRANT ARREST"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": "2026-11-26",
+   "disposition": "REFERRED TO OUTSIDE AGENCY",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067599",
    "occurred_from": "2026-11-26T00:58:00-08:00",
@@ -397,7 +2799,7 @@
    },
    "reported_at": "2026-11-26T00:58:25-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Warrant arrest"
   },
   {
@@ -406,8 +2808,8 @@
    "charges": [
     "GRAND THEFT - FROM BUILDINGS"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": "2026-11-26",
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067598",
    "occurred_from": "2026-11-01T00:00:00-07:00",
@@ -456,8 +2858,8 @@
    "charges": [
     "DISORDERLY CONDUCT:ALCOHOL"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": "2026-11-26",
+   "disposition": "CLOSED: SUBJECT ARRESTED",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067593",
    "occurred_from": "2026-11-26T00:21:08-08:00",
@@ -472,8 +2874,29 @@
    },
    "reported_at": "2026-11-26T00:21:08-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Alcohol"
+  },
+  {
+   "case_id": null,
+   "category": "mental_medical",
+   "charges": [],
+   "disposition": "CLOSED: SUBJECT ARRESTED",
+   "disposition_date": "2026-12-01",
+   "hidden_default": false,
+   "id": "sbacc5cb00f14e3",
+   "occurred_from": null,
+   "occurred_to": null,
+   "place": {
+    "kind": "area",
+    "lat": 34.0689,
+    "lon": -118.4452,
+    "radius_m": 400
+   },
+   "reported_at": "2026-11-26T00:00:00-08:00",
+   "sensitive": true,
+   "status": "closed",
+   "title": "Sensitive report"
   },
   {
    "case_id": null,
@@ -604,14 +3027,14 @@
    "case_id": "26-2332",
    "category": "violent",
    "charges": [
-    "415 FIGHT"
+    "BATTERY"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": null,
+   "disposition": "CLOSED: SUBJECT ARRESTED",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067483",
-   "occurred_from": "2026-11-25T16:20:35-08:00",
-   "occurred_to": "2026-11-25T16:20:35-08:00",
+   "occurred_from": "2026-11-25T16:20:00-08:00",
+   "occurred_to": "2026-11-25T16:20:00-08:00",
    "place": {
     "address": "757 WESTWOOD PZ",
     "kind": "building",
@@ -622,8 +3045,8 @@
    },
    "reported_at": "2026-11-25T16:20:35-08:00",
    "sensitive": false,
-   "status": "open",
-   "title": "Fight"
+   "status": "closed",
+   "title": "Battery"
   },
   {
    "case_id": null,
@@ -656,8 +3079,8 @@
    "charges": [
     "PETTY THEFT - BICYCLES"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": "2026-11-25",
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067464",
    "occurred_from": "2026-11-20T07:00:00-08:00",
@@ -682,7 +3105,7 @@
     "SUSPECT IN CUSTODY"
    ],
    "disposition": "CANCELLED REPORT",
-   "disposition_date": "2026-11-25",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067459",
    "occurred_from": "2026-11-25T17:21:23-08:00",
@@ -781,8 +3204,8 @@
    "charges": [
     "OBTAIN MONEY/ETC BY FALSE PRETENSES"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": "2026-11-26",
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067442",
    "occurred_from": "2026-11-24T00:23:09-08:00",
@@ -832,7 +3255,7 @@
     "MISSING PERSON(S)"
    ],
    "disposition": "CANCELLED REPORT",
-   "disposition_date": "2026-11-25",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067427",
    "occurred_from": "2026-11-19T11:12:00-08:00",
@@ -879,14 +3302,14 @@
    "case_id": "26-2327",
    "category": "vandalism",
    "charges": [
-    "VANDALISM REPORT"
+    "VANDALISM:DEFACE PROPERTY"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": null,
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026067377",
-   "occurred_from": "2026-11-25T03:51:31-08:00",
-   "occurred_to": "2026-11-25T03:51:31-08:00",
+   "occurred_from": "2026-11-24T22:37:00-08:00",
+   "occurred_to": "2026-11-24T22:49:00-08:00",
    "place": {
     "address": "430 CHARLES E YOUNG DR W",
     "kind": "building",
@@ -1119,28 +3542,28 @@
   },
   {
    "case_id": "26-2324",
-   "category": "vehicle",
+   "category": "admin",
    "charges": [
-    "TAMPER WITH VEHICLE"
+    "COURTESY REPORT"
    ],
    "disposition": "COURTESY REPORT",
-   "disposition_date": "2026-11-25",
-   "hidden_default": false,
+   "disposition_date": null,
+   "hidden_default": true,
    "id": "2026067323",
    "occurred_from": "2026-11-24T19:58:57-08:00",
    "occurred_to": "2026-11-24T19:58:57-08:00",
    "place": {
-    "address": "10999 WEYBURN AVE/GAYLEY AVE",
+    "address": "LOS ANGELES, CA",
     "kind": "address",
-    "lat": 34.062040991821,
-    "lon": -118.447961307124,
+    "lat": 34.0688663,
+    "lon": -118.449074,
     "name": null,
     "radius_m": 0
    },
    "reported_at": "2026-11-24T19:58:57-08:00",
    "sensitive": false,
    "status": "closed",
-   "title": "Vehicle tampering"
+   "title": "Courtesy report"
   },
   {
    "case_id": null,
@@ -1223,8 +3646,8 @@
    "charges": [
     "BURGLARY"
    ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": "2026-11-25",
+   "disposition": "CLOSED: SUBJECT ARRESTED",
+   "disposition_date": "2026-12-01",
    "hidden_default": false,
    "id": "2026067283",
    "occurred_from": "2026-11-24T14:30:00-08:00",
@@ -1239,7 +3662,7 @@
    },
    "reported_at": "2026-11-24T15:39:04-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Burglary"
   },
   {
@@ -1930,8 +4353,8 @@
    "case_id": "26-2311",
    "category": "theft",
    "charges": [
-    "COMMIT MAIL THEFT",
-    "IDENTITY THEFT: GET CREDIT/ETC OTHER`S ID"
+    "IDENTITY THEFT: GET CREDIT/ETC OTHER`S ID",
+    "COURTESY REPORT"
    ],
    "disposition": "COURTESY REPORT",
    "disposition_date": "2026-11-25",
@@ -2301,13 +4724,13 @@
   },
   {
    "case_id": "26-2303",
-   "category": "violent",
+   "category": "admin",
    "charges": [
-    "ROBBERY"
+    "COURTESY REPORT"
    ],
    "disposition": "COURTESY REPORT",
-   "disposition_date": "2026-11-23",
-   "hidden_default": false,
+   "disposition_date": null,
+   "hidden_default": true,
    "id": "2026066866",
    "occurred_from": "2026-11-22T12:10:00-08:00",
    "occurred_to": "2026-11-22T12:10:00-08:00",
@@ -2322,7 +4745,7 @@
    "reported_at": "2026-11-22T13:58:21-08:00",
    "sensitive": false,
    "status": "closed",
-   "title": "Robbery"
+   "title": "Courtesy report"
   },
   {
    "case_id": "26-2304",
@@ -4426,8 +6849,8 @@
    "charges": [
     "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
    ],
-   "disposition": "VICTIM NOT DESIROUS OF REPORT",
-   "disposition_date": null,
+   "disposition": "OPEN CASE",
+   "disposition_date": "2026-11-30",
    "hidden_default": false,
    "id": "2026066158",
    "occurred_from": "2026-11-17T17:00:00-08:00",
@@ -4442,7 +6865,7 @@
    },
    "reported_at": "2026-11-18T16:29:26-08:00",
    "sensitive": false,
-   "status": "closed",
+   "status": "open",
    "title": "Vehicle theft"
   },
   {
@@ -4651,14 +7074,14 @@
    "charges": [
     "FIRE ALARM"
    ],
-   "disposition": "CANCELLED BY AUTHORIZED ARTY",
+   "disposition": "CANCELLED BY AUTHORIZED Y",
    "disposition_date": null,
    "hidden_default": true,
    "id": "2026066112",
    "occurred_from": "2026-11-18T11:15:30-08:00",
    "occurred_to": "2026-11-18T11:15:30-08:00",
    "place": {
-    "address": "100 MEDICAL PZ                           P",
+    "address": "100 MEDICAL PZ                           PART",
     "kind": "building",
     "lat": 34.065127970185,
     "lon": -118.445827971787,
@@ -4676,14 +7099,14 @@
    "charges": [
     "FIRE ALARM DRILL"
    ],
-   "disposition": "CANCELLED BY AUTHORIZED ARTY",
+   "disposition": "CANCELLED BY AUTHORIZED Y",
    "disposition_date": null,
    "hidden_default": true,
    "id": "2026066111",
    "occurred_from": "2026-11-18T11:15:17-08:00",
    "occurred_to": "2026-11-18T11:15:17-08:00",
    "place": {
-    "address": "100 MEDICAL PZ                           P",
+    "address": "100 MEDICAL PZ                           PART",
     "kind": "building",
     "lat": 34.065127970185,
     "lon": -118.445827971787,
@@ -4985,8 +7408,8 @@
    "place": {
     "address": "612 CHARLES E YOUNG DR E",
     "kind": "address",
-    "lat": 34.0709741,
-    "lon": -118.4396451,
+    "lat": 34.0695409,
+    "lon": -118.4402402,
     "name": null,
     "radius_m": 0
    },
@@ -8294,7 +10717,7 @@
     "WARRANT ARREST"
    ],
    "disposition": "CLOSED: SUBJECT ARRESTED",
-   "disposition_date": "2026-11-12",
+   "disposition_date": "2026-12-01",
    "hidden_default": false,
    "id": "2026064585",
    "occurred_from": "2026-11-11T21:10:00-08:00",
@@ -8327,8 +10750,8 @@
    "place": {
     "address": "612 CHARLES E YOUNG DR E",
     "kind": "address",
-    "lat": 34.0709741,
-    "lon": -118.4396451,
+    "lat": 34.0695409,
+    "lon": -118.4402402,
     "name": null,
     "radius_m": 0
    },
@@ -9643,28 +12066,28 @@
   },
   {
    "case_id": "26-2198",
-   "category": "theft",
+   "category": "admin",
    "charges": [
-    "THEFT BY USE OF ACCESS CARD INFORMATION"
+    "COURTESY REPORT"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-11",
-   "hidden_default": false,
+   "disposition": "COURTESY REPORT",
+   "disposition_date": null,
+   "hidden_default": true,
    "id": "2026064243",
    "occurred_from": "2026-11-09T14:00:00-08:00",
    "occurred_to": "2026-11-09T14:00:00-08:00",
    "place": {
-    "address": "10905 OHIO AVENUE",
+    "address": "LOS ANGELES, CA",
     "kind": "address",
-    "lat": 34.053508166275,
-    "lon": -118.44174982541,
+    "lat": 34.0688663,
+    "lon": -118.449074,
     "name": null,
     "radius_m": 0
    },
    "reported_at": "2026-11-09T17:26:37-08:00",
    "sensitive": false,
-   "status": "open",
-   "title": "Theft"
+   "status": "closed",
+   "title": "Courtesy report"
   },
   {
    "case_id": "26-2197",
@@ -11160,8 +13583,8 @@
     "PETTY THEFT - FROM BUILDINGS",
     "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-09",
+   "disposition": "CLOSED: NO FURTHER ACTION",
+   "disposition_date": "2026-12-02",
    "hidden_default": false,
    "id": "2026063589",
    "occurred_from": "2026-11-03T13:50:00-08:00",
@@ -11176,7 +13599,7 @@
    },
    "reported_at": "2026-11-06T17:28:56-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Vehicle theft"
   },
   {
@@ -12671,8 +15094,8 @@
    "charges": [
     "VANDALISM:DAMAGE PROPERTY"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-06",
+   "disposition": "CLOSED: NO FURTHER ACTION",
+   "disposition_date": "2026-12-02",
    "hidden_default": false,
    "id": "2026062987",
    "occurred_from": "2026-10-14T00:00:00-07:00",
@@ -12687,7 +15110,7 @@
    },
    "reported_at": "2026-11-04T10:43:30-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Vandalism"
   },
   {
@@ -12963,8 +15386,8 @@
    "charges": [
     "PETTY THEFT - MAIL OR PACKAGE"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-04",
+   "disposition": "CLOSED: NO FURTHER ACTION",
+   "disposition_date": "2026-12-02",
    "hidden_default": false,
    "id": "2026062822",
    "occurred_from": "2026-10-30T10:37:24-07:00",
@@ -12979,7 +15402,7 @@
    },
    "reported_at": "2026-11-03T19:36:15-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Theft"
   },
   {
@@ -13038,8 +15461,8 @@
    "charges": [
     "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-06",
+   "disposition": "VICTIM NOT DESIROUS OF REPORT",
+   "disposition_date": null,
    "hidden_default": false,
    "id": "2026062798",
    "occurred_from": "2026-10-31T19:45:41-07:00",
@@ -13054,7 +15477,7 @@
    },
    "reported_at": "2026-11-03T17:10:04-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Vehicle theft"
   },
   {
@@ -13063,8 +15486,8 @@
    "charges": [
     "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-04",
+   "disposition": "CLOSED: NO FURTHER ACTION",
+   "disposition_date": "2026-12-02",
    "hidden_default": false,
    "id": "2026062790",
    "occurred_from": "2026-11-03T00:00:00-08:00",
@@ -13079,7 +15502,7 @@
    },
    "reported_at": "2026-11-03T16:22:55-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Vehicle theft"
   },
   {
@@ -13088,8 +15511,8 @@
    "charges": [
     "TAMPER WITH VEHICLE"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-06",
+   "disposition": "CLOSED: NO FURTHER ACTION",
+   "disposition_date": "2026-12-02",
    "hidden_default": false,
    "id": "2026062785",
    "occurred_from": "2026-11-01T15:58:00-08:00",
@@ -13104,7 +15527,7 @@
    },
    "reported_at": "2026-11-03T15:58:59-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Vehicle tampering"
   },
   {
@@ -13685,8 +16108,8 @@
    "charges": [
     "TAMPER WITH VEHICLE"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-03",
+   "disposition": "CLOSED / INACTIVE: NO LEADS",
+   "disposition_date": "2026-12-02",
    "hidden_default": false,
    "id": "2026062630",
    "occurred_from": "2026-11-02T15:20:00-08:00",
@@ -13701,7 +16124,7 @@
    },
    "reported_at": "2026-11-02T23:17:46-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Vehicle tampering"
   },
   {
@@ -14165,8 +16588,8 @@
    "charges": [
     "PETTY THEFT - BICYCLES"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-02",
+   "disposition": "VICTIM NOT DESIROUS OF REPORT",
+   "disposition_date": null,
    "hidden_default": false,
    "id": "2026062305",
    "occurred_from": "2026-10-31T15:00:00-07:00",
@@ -14181,7 +16604,7 @@
    },
    "reported_at": "2026-11-01T22:21:48-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Theft"
   },
   {
@@ -14190,8 +16613,8 @@
    "charges": [
     "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-02",
+   "disposition": "CLOSED: NO FURTHER ACTION",
+   "disposition_date": "2026-12-02",
    "hidden_default": false,
    "id": "2026062302",
    "occurred_from": "2026-11-01T19:35:00-08:00",
@@ -14206,7 +16629,7 @@
    },
    "reported_at": "2026-11-01T21:49:44-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Vehicle theft"
   },
   {
@@ -14265,8 +16688,8 @@
    "charges": [
     "PETTY THEFT - FROM BUILDINGS"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-02",
+   "disposition": "VICTIM NOT DESIROUS OF REPORT",
+   "disposition_date": null,
    "hidden_default": false,
    "id": "2026062266",
    "occurred_from": "2026-10-28T00:45:00-07:00",
@@ -14281,7 +16704,7 @@
    },
    "reported_at": "2026-11-01T19:00:02-08:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Theft"
   },
   {
@@ -15045,8 +17468,8 @@
    "charges": [
     "PETTY THEFT - FROM BUILDINGS"
    ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-11-02",
+   "disposition": "CLOSED: NO FURTHER ACTION",
+   "disposition_date": "2026-12-02",
    "hidden_default": false,
    "id": "2026062105",
    "occurred_from": "2026-10-31T20:20:00-07:00",
@@ -15061,7 +17484,7 @@
    },
    "reported_at": "2026-10-31T21:28:42-07:00",
    "sensitive": false,
-   "status": "open",
+   "status": "closed",
    "title": "Theft"
   },
   {
@@ -21597,11 +24020,11 @@
    "occurred_from": "2026-10-21T13:12:00-07:00",
    "occurred_to": "2026-10-21T13:12:00-07:00",
    "place": {
-    "address": "N/A",
-    "kind": "building",
-    "lat": 34.065127970185,
-    "lon": -118.445827971787,
-    "name": "MEDICAL PLAZA 300 GOLDBERG MEDICAL BLDG",
+    "address": null,
+    "kind": "none",
+    "lat": null,
+    "lon": null,
+    "name": null,
     "radius_m": 0
    },
    "reported_at": "2026-10-21T13:12:48-07:00",
@@ -31072,7 +33495,7 @@
     "VANDALISM:DAMAGE PROPERTY"
    ],
    "disposition": "CLOSED: SUBJECT ARRESTED",
-   "disposition_date": "2026-10-06",
+   "disposition_date": "2026-12-01",
    "hidden_default": false,
    "id": "2026055947",
    "occurred_from": "2026-10-05T11:53:00-07:00",
@@ -32045,2943 +34468,17 @@
    "sensitive": true,
    "status": "closed",
    "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "other",
-   "charges": [
-    "ARSON REPORT"
-   ],
-   "disposition": "DUPLICATE EVENT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055509",
-   "occurred_from": "2026-10-02T22:46:35-07:00",
-   "occurred_to": "2026-10-02T22:46:35-07:00",
-   "place": {
-    "address": "10945 LE CONTE AVE",
-    "kind": "building",
-    "lat": 34.063721715198,
-    "lon": -118.446163460777,
-    "name": "PETER UEBERROTH BUILDING",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T22:46:35-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Arson"
-  },
-  {
-   "case_id": null,
-   "category": "violent",
-   "charges": [
-    "THREATS REPORT"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055508",
-   "occurred_from": "2026-10-02T22:42:24-07:00",
-   "occurred_to": "2026-10-02T22:42:24-07:00",
-   "place": {
-    "address": "1250 16TH ST",
-    "kind": "address",
-    "lat": 34.027579308024,
-    "lon": -118.486185163843,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T22:42:24-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Threats"
-  },
-  {
-   "case_id": null,
-   "category": "other",
-   "charges": [
-    "ARSON REPORT"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055505",
-   "occurred_from": "2026-10-02T22:35:03-07:00",
-   "occurred_to": "2026-10-02T22:35:03-07:00",
-   "place": {
-    "address": "10945 LE CONTE AVE",
-    "kind": "building",
-    "lat": 34.063721715198,
-    "lon": -118.446163460777,
-    "name": "PETER UEBERROTH BUILDING",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T22:35:03-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Arson"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "DISTURBING THE PEACE"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055482",
-   "occurred_from": "2026-10-02T21:00:54-07:00",
-   "occurred_to": "2026-10-02T21:00:54-07:00",
-   "place": {
-    "address": "351 CHARLES E YOUNG DR W",
-    "kind": "address",
-    "lat": 34.072975098267,
-    "lon": -118.439705519515,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T21:00:54-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Disturbance"
-  },
-  {
-   "case_id": "26-1838",
-   "category": "admin",
-   "charges": [
-    "PROPERTY REPORT ONLY"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": "2026-10-05",
-   "hidden_default": true,
-   "id": "2026055473",
-   "occurred_from": "2026-10-02T15:00:00-07:00",
-   "occurred_to": "2026-10-02T15:05:00-07:00",
-   "place": {
-    "address": "310 DE NEVE DR",
-    "kind": "building",
-    "lat": 34.072734350717,
-    "lon": -118.45285222158,
-    "name": "RIEBER HALL",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T20:28:55-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Property report"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "UNAUTHORIZED SUBJECTS"
-   ],
-   "disposition": "FIELD INTERVIEWED",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055471",
-   "occurred_from": "2026-10-02T20:12:45-07:00",
-   "occurred_to": "2026-10-02T20:12:45-07:00",
-   "place": {
-    "address": "604 ROSE AVE",
-    "kind": "address",
-    "lat": 34.0266655,
-    "lon": -118.4137241,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T20:12:45-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Unauthorized people"
-  },
-  {
-   "case_id": null,
-   "category": "admin",
-   "charges": [
-    "MISC PC CODE VIOLATION"
-   ],
-   "disposition": "VICTIM NOT DESIROUS OF REPORT",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055468",
-   "occurred_from": "2026-10-02T20:01:22-07:00",
-   "occurred_to": "2026-10-02T20:01:22-07:00",
-   "place": {
-    "address": "601 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.06788777535,
-    "lon": -118.445084717395,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T20:01:22-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Miscellaneous report"
-  },
-  {
-   "case_id": null,
-   "category": "theft",
-   "charges": [
-    "PETTY THEFT REPORT"
-   ],
-   "disposition": "UNABLE TO LOCATE",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055466",
-   "occurred_from": "2026-10-02T19:49:33-07:00",
-   "occurred_to": "2026-10-02T19:49:33-07:00",
-   "place": {
-    "address": "757 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.065912663582,
-    "lon": -118.445274621639,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T19:49:33-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Theft"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055456",
-   "occurred_from": "2026-10-02T17:25:39-07:00",
-   "occurred_to": "2026-10-02T17:25:39-07:00",
-   "place": {
-    "address": "200 MEDICAL PZ",
-    "kind": "building",
-    "lat": 34.064844124265,
-    "lon": -118.445809063469,
-    "name": "MEDICAL PLAZA 200 PETER MORTON BUILDING",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T17:25:39-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": null,
-   "category": "admin",
-   "charges": [
-    "MISC PC CODE VIOLATION"
-   ],
-   "disposition": "CANCELLED BY REPORTING PARTY",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055445",
-   "occurred_from": "2026-10-02T15:56:15-07:00",
-   "occurred_to": "2026-10-02T15:56:15-07:00",
-   "place": {
-    "address": "601 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.06788777535,
-    "lon": -118.445084717395,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T15:56:15-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Miscellaneous report"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055443",
-   "occurred_from": "2026-10-02T15:29:22-07:00",
-   "occurred_to": "2026-10-02T15:29:22-07:00",
-   "place": {
-    "address": "555 WESTWOOD PZ",
-    "kind": "building",
-    "lat": 34.068268713913,
-    "lon": -118.445052132064,
-    "name": "STRATHMORE BUILDING",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T15:29:22-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUBJECT REFUSING TO LEAVE"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055442",
-   "occurred_from": "2026-10-02T15:25:24-07:00",
-   "occurred_to": "2026-10-02T15:25:24-07:00",
-   "place": {
-    "address": "757 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.065912663582,
-    "lon": -118.445274621639,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T15:25:24-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Refusing to leave"
-  },
-  {
-   "case_id": null,
-   "category": "vehicle",
-   "charges": [
-    "MISDEMEANOR HIT AND RUN REPORT"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055440",
-   "occurred_from": "2026-10-02T15:17:00-07:00",
-   "occurred_to": "2026-10-02T15:17:00-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T15:17:00-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Hit and run"
-  },
-  {
-   "case_id": null,
-   "category": "other",
-   "charges": [
-    "MISSING PERSON(S)"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055428",
-   "occurred_from": "2026-10-02T14:08:00-07:00",
-   "occurred_to": "2026-10-02T14:08:00-07:00",
-   "place": {
-    "address": "601 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.06788777535,
-    "lon": -118.445084717395,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T14:08:00-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Missing person"
-  },
-  {
-   "case_id": null,
-   "category": "theft",
-   "charges": [
-    "GRAND THEFT REPORT"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055425",
-   "occurred_from": "2026-10-02T13:53:29-07:00",
-   "occurred_to": "2026-10-02T13:53:29-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T13:53:29-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Theft"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "UNAUTHORIZED SUBJECTS"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055418",
-   "occurred_from": "2026-10-02T13:25:54-07:00",
-   "occurred_to": "2026-10-02T13:25:54-07:00",
-   "place": {
-    "address": "240 CHARLES E YOUNG DR N",
-    "kind": "address",
-    "lat": 34.0759492,
-    "lon": -118.4408451,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T13:25:54-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Unauthorized people"
-  },
-  {
-   "case_id": "26-1836",
-   "category": "violent",
-   "charges": [
-    "BATTERY ON PEACE OFFICER/EMERGENCY PERSONNEL/ETC"
-   ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-10-05",
-   "hidden_default": false,
-   "id": "2026055414",
-   "occurred_from": "2026-10-02T13:11:00-07:00",
-   "occurred_to": "2026-10-02T13:11:00-07:00",
-   "place": {
-    "address": "757 WESTWOOD PZ",
-    "kind": "building",
-    "lat": 34.065912663582,
-    "lon": -118.445274621639,
-    "name": "RRMC ER",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T13:13:40-07:00",
-   "sensitive": false,
-   "status": "open",
-   "title": "Battery"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055402",
-   "occurred_from": "2026-10-02T12:13:04-07:00",
-   "occurred_to": "2026-10-02T12:13:04-07:00",
-   "place": {
-    "address": "11811 VENICE BLVD",
-    "kind": "building",
-    "lat": 34.008061381733,
-    "lon": -118.425957428764,
-    "name": "VENICE BARRY APARTMENTS",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T12:13:04-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055399",
-   "occurred_from": "2026-10-02T11:56:48-07:00",
-   "occurred_to": "2026-10-02T11:56:48-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T11:56:48-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUBJECT REFUSING TO LEAVE"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055394",
-   "occurred_from": "2026-10-02T11:36:00-07:00",
-   "occurred_to": "2026-10-02T11:36:00-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T11:36:00-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Refusing to leave"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE INVESTIGATION"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055390",
-   "occurred_from": "2026-10-02T11:21:04-07:00",
-   "occurred_to": "2026-10-02T11:21:04-07:00",
-   "place": {
-    "address": "3770 KEYSTONE AVE",
-    "kind": "building",
-    "lat": 34.02002109652,
-    "lon": -118.406630523419,
-    "name": "KEYSTONE APARTMENTS",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T11:21:04-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Fire investigation"
-  },
-  {
-   "case_id": "26-1837",
-   "category": "other",
-   "charges": [
-    "WARRANT ARREST"
-   ],
-   "disposition": "REFERRED TO OUTSIDE AGENCY",
-   "disposition_date": "2026-10-05",
-   "hidden_default": false,
-   "id": "2026055383",
-   "occurred_from": "2026-10-02T10:40:00-07:00",
-   "occurred_to": "2026-10-02T10:40:00-07:00",
-   "place": {
-    "address": "720 GAYLEY AVE",
-    "kind": "building",
-    "lat": 34.0650082,
-    "lon": -118.4480506,
-    "name": "PARKING STRUCTURE 1",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T10:40:01-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Warrant arrest"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "BURGLARY ALARM"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055352",
-   "occurred_from": "2026-10-02T09:00:02-07:00",
-   "occurred_to": "2026-10-02T09:00:02-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T09:00:02-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Burglar alarm"
-  },
-  {
-   "case_id": null,
-   "category": "admin",
-   "charges": [
-    "INVESTIGATION"
-   ],
-   "disposition": "REFERRED TO OUTSIDE AGENCY",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055326",
-   "occurred_from": "2026-10-02T08:07:34-07:00",
-   "occurred_to": "2026-10-02T08:07:34-07:00",
-   "place": {
-    "address": "757 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.065912663582,
-    "lon": -118.445274621639,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T08:07:34-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Investigation"
-  },
-  {
-   "case_id": "26-1835",
-   "category": "violent",
-   "charges": [
-    "THREATEN CRIME W/INTENT TO TERRORIZE"
-   ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-10-14",
-   "hidden_default": false,
-   "id": "2026055323",
-   "occurred_from": "2024-09-26T07:31:31-07:00",
-   "occurred_to": "2026-09-11T07:31:32-07:00",
-   "place": {
-    "address": "405 HILGARD AVE",
-    "kind": "building",
-    "lat": 34.075170568964,
-    "lon": -118.438492667163,
-    "name": "UCLA",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T07:35:58-07:00",
-   "sensitive": false,
-   "status": "open",
-   "title": "Threats"
-  },
-  {
-   "case_id": "26-1834",
-   "category": "admin",
-   "charges": [
-    "INVESTIGATION"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": "2026-10-05",
-   "hidden_default": true,
-   "id": "2026055307",
-   "occurred_from": "2026-10-02T06:23:00-07:00",
-   "occurred_to": "2026-10-02T06:23:00-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T06:39:10-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Investigation"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REFERRED TO OUTSIDE AGENCY",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055280",
-   "occurred_from": "2026-10-02T02:53:30-07:00",
-   "occurred_to": "2026-10-02T02:53:30-07:00",
-   "place": {
-    "address": "900-BLOCK WEYBURN PL",
-    "kind": "block",
-    "lat": 34.061965,
-    "lon": -118.448766,
-    "name": null,
-    "radius_m": 80
-   },
-   "reported_at": "2026-10-02T02:53:30-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055278",
-   "occurred_from": "2026-10-02T02:52:37-07:00",
-   "occurred_to": "2026-10-02T02:52:37-07:00",
-   "place": {
-    "address": "910 WEYBURN PL",
-    "kind": "building",
-    "lat": 34.0621397,
-    "lon": -118.4489138,
-    "name": "PALO VERDE",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T02:52:37-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REFERRED TO OUTSIDE AGENCY",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055277",
-   "occurred_from": "2026-10-02T02:51:39-07:00",
-   "occurred_to": "2026-10-02T02:51:39-07:00",
-   "place": {
-    "address": "1000-BLOCK VETERAN AVE",
-    "kind": "block",
-    "lat": 34.06065099584,
-    "lon": -118.449944257279,
-    "name": null,
-    "radius_m": 80
-   },
-   "reported_at": "2026-10-02T02:51:39-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055276",
-   "occurred_from": "2026-10-02T02:50:40-07:00",
-   "occurred_to": "2026-10-02T02:50:40-07:00",
-   "place": {
-    "address": "1000 VETERAN AVE",
-    "kind": "building",
-    "lat": 34.060927290347,
-    "lon": -118.450179540852,
-    "name": "REHABILITATION CENTER",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T02:50:40-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "UNAUTHORIZED SUBJECTS"
-   ],
-   "disposition": "WARNED OR ADVISED",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055253",
-   "occurred_from": "2026-10-02T01:11:47-07:00",
-   "occurred_to": "2026-10-02T01:11:47-07:00",
-   "place": {
-    "address": "101 BELLAGIO DR",
-    "kind": "address",
-    "lat": 34.0760218,
-    "lon": -118.4541084,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-02T01:11:47-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Unauthorized people"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "CANCELLED BY AUTHORIZED PARTY",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "s2f94e1ad79951a",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-10-02T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "REFERRED TO OUTSIDE AGENCY",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "sc930d9590c112a",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-10-02T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "REFERRED TO OUTSIDE AGENCY",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "s083c4d04fe81d8",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-10-02T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "s8c0d0738a97b8a",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-10-02T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "s467668653830bc",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-10-02T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "s4deedd526eefcf",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-10-02T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "admin",
-   "charges": [
-    "MISC PC CODE VIOLATION"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055184",
-   "occurred_from": "2026-10-01T21:42:04-07:00",
-   "occurred_to": "2026-10-01T21:42:04-07:00",
-   "place": {
-    "address": "601 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.06788777535,
-    "lon": -118.445084717395,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T21:42:04-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Miscellaneous report"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "SMELL OR SIGHT OF SMOKE"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055179",
-   "occurred_from": "2026-10-01T21:24:24-07:00",
-   "occurred_to": "2026-10-01T21:24:24-07:00",
-   "place": {
-    "address": "345 DE NEVE DR",
-    "kind": "building",
-    "lat": 34.071124728114,
-    "lon": -118.451770521191,
-    "name": "HOLLY RIDGE",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T21:24:24-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Smoke reported"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUSPICIOUS CIRCUMSTANCES"
-   ],
-   "disposition": "UNABLE TO LOCATE",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055172",
-   "occurred_from": "2026-10-01T20:50:37-07:00",
-   "occurred_to": "2026-10-01T20:50:37-07:00",
-   "place": {
-    "address": "351 CHARLES E YOUNG DR W",
-    "kind": "address",
-    "lat": 34.072975098267,
-    "lon": -118.439705519515,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T20:50:37-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Suspicious activity"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "SMELL OR SIGHT OF SMOKE"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055171",
-   "occurred_from": "2026-10-01T20:47:28-07:00",
-   "occurred_to": "2026-10-01T20:47:28-07:00",
-   "place": {
-    "address": "302 SYCAMORE CT",
-    "kind": "building",
-    "lat": 34.0752829,
-    "lon": -118.442822,
-    "name": "PARKING STRUCTURE 5",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T20:47:28-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Smoke reported"
-  },
-  {
-   "case_id": "26-1833",
-   "category": "drugs_alcohol",
-   "charges": [
-    "PARAPHERNALIA - POSSESS UNLAWFUL"
-   ],
-   "disposition": "CLOSED: SUBJECT ARRESTED",
-   "disposition_date": "2026-10-05",
-   "hidden_default": false,
-   "id": "2026055161",
-   "occurred_from": "2026-10-01T20:24:59-07:00",
-   "occurred_to": "2026-10-01T20:25:00-07:00",
-   "place": {
-    "address": "972 GAYLEY AVE",
-    "kind": "building",
-    "lat": 34.062528249164,
-    "lon": -118.44813210945,
-    "name": "FAT SALS DELI",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T20:12:29-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Drug paraphernalia"
-  },
-  {
-   "case_id": null,
-   "category": "vehicle",
-   "charges": [
-    "MISDEMEANOR HIT AND RUN REPORT"
-   ],
-   "disposition": "CANCELLED BY REPORTING PARTY",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055124",
-   "occurred_from": "2026-10-01T17:24:11-07:00",
-   "occurred_to": "2026-10-01T17:24:11-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T17:24:11-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Hit and run"
-  },
-  {
-   "case_id": null,
-   "category": "weapons",
-   "charges": [
-    "SHOTS FIRED"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055123",
-   "occurred_from": "2026-10-01T17:24:10-07:00",
-   "occurred_to": "2026-10-01T17:24:10-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T17:24:10-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Shots reported"
-  },
-  {
-   "case_id": null,
-   "category": "violent",
-   "charges": [
-    "BATTERY REPORT"
-   ],
-   "disposition": "VICTIM NOT DESIROUS OF REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055112",
-   "occurred_from": "2026-10-01T16:25:42-07:00",
-   "occurred_to": "2026-10-01T16:25:42-07:00",
-   "place": {
-    "address": "10920 WILSHIRE BLVD",
-    "kind": "address",
-    "lat": 34.05849645077,
-    "lon": -118.44470638207,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T16:25:42-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Battery"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "SMELL OR SIGHT OF SMOKE"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055087",
-   "occurred_from": "2026-10-01T14:42:50-07:00",
-   "occurred_to": "2026-10-01T14:42:50-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T14:42:50-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Smoke reported"
-  },
-  {
-   "case_id": null,
-   "category": "admin",
-   "charges": [
-    "MISCELLANEOUS INCIDENT"
-   ],
-   "disposition": "INFORMATION ONLY",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055085",
-   "occurred_from": "2026-10-01T14:35:09-07:00",
-   "occurred_to": "2026-10-01T14:35:09-07:00",
-   "place": {
-    "address": "405 HILGARD AVE",
-    "kind": "address",
-    "lat": 34.075170568964,
-    "lon": -118.438492667163,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T14:35:09-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Miscellaneous incident"
-  },
-  {
-   "case_id": "26-1832",
-   "category": "vandalism",
-   "charges": [
-    "VANDALISM:DEFACE PROPERTY"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": "2026-10-02",
-   "hidden_default": false,
-   "id": "2026055065",
-   "occurred_from": "2026-08-29T14:05:00-07:00",
-   "occurred_to": "2026-08-29T14:15:00-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T12:55:43-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Vandalism"
-  },
-  {
-   "case_id": "26-1831",
-   "category": "vehicle",
-   "charges": [
-    "VEHICLE TOW REPORT"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055058",
-   "occurred_from": "2026-10-01T12:15:18-07:00",
-   "occurred_to": "2026-10-01T12:15:19-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T12:15:19-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Vehicle towed"
-  },
-  {
-   "case_id": null,
-   "category": "other",
-   "charges": [
-    "MISSING PERSON(S)"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055045",
-   "occurred_from": "2026-10-01T11:36:45-07:00",
-   "occurred_to": "2026-10-01T11:36:45-07:00",
-   "place": {
-    "address": "757 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.065912663582,
-    "lon": -118.445274621639,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T11:36:45-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Missing person"
-  },
-  {
-   "case_id": "26-1830",
-   "category": "admin",
-   "charges": [
-    "COURTESY REPORT"
-   ],
-   "disposition": "COURTESY REPORT",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055044",
-   "occurred_from": "2026-09-26T21:00:00-07:00",
-   "occurred_to": "2026-09-27T00:00:00-07:00",
-   "place": {
-    "address": "LOS ANGELES, CA",
-    "kind": "address",
-    "lat": 34.0688663,
-    "lon": -118.449074,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T11:33:49-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Courtesy report"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "UNAUTHORIZED SUBJECTS"
-   ],
-   "disposition": "WARNED OR ADVISED",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055039",
-   "occurred_from": "2026-10-01T11:18:07-07:00",
-   "occurred_to": "2026-10-01T11:18:07-07:00",
-   "place": {
-    "address": "337 CHARLES E YOUNG DR E",
-    "kind": "address",
-    "lat": 34.06918459971,
-    "lon": -118.448547608103,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T11:18:07-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Unauthorized people"
-  },
-  {
-   "case_id": null,
-   "category": "admin",
-   "charges": [
-    "INVESTIGATION"
-   ],
-   "disposition": "INFORMATION ONLY",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026055012",
-   "occurred_from": "2026-10-01T10:01:00-07:00",
-   "occurred_to": "2026-10-01T10:01:00-07:00",
-   "place": {
-    "address": "757 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.065912663582,
-    "lon": -118.445274621639,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T10:01:00-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Investigation"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "UNAUTHORIZED SUBJECTS"
-   ],
-   "disposition": "UNABLE TO LOCATE",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026055003",
-   "occurred_from": "2026-10-01T09:31:28-07:00",
-   "occurred_to": "2026-10-01T09:31:28-07:00",
-   "place": {
-    "address": "410 CHARLES E YOUNG DR E",
-    "kind": "address",
-    "lat": 34.0695409,
-    "lon": -118.4402402,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T09:31:28-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Unauthorized people"
-  },
-  {
-   "case_id": "26-1829",
-   "category": "vandalism",
-   "charges": [
-    "VANDALISM:DESTROY OTHER`S PROPERTY",
-    "TRESPASS:OCCUPY PROPERTY WITHOUT CONSENT",
-    "LOST PROPERTY REPORT"
-   ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-10-05",
-   "hidden_default": false,
-   "id": "2026054975",
-   "occurred_from": "2026-09-30T23:00:54-07:00",
-   "occurred_to": "2026-10-01T08:16:55-07:00",
-   "place": {
-    "address": "11303 CONSTITUTION AVE",
-    "kind": "building",
-    "lat": 34.06117,
-    "lon": -118.453394,
-    "name": "JACKIE ROBINSON STADIUM",
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T08:23:54-07:00",
-   "sensitive": false,
-   "status": "open",
-   "title": "Vandalism"
-  },
-  {
-   "case_id": "26-1828",
-   "category": "admin",
-   "charges": [
-    "INVESTIGATION"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": "2026-10-05",
-   "hidden_default": true,
-   "id": "2026054950",
-   "occurred_from": "2026-09-29T05:45:00-07:00",
-   "occurred_to": "2026-10-01T05:45:00-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T05:45:43-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Investigation"
-  },
-  {
-   "case_id": "26-1827",
-   "category": "vehicle",
-   "charges": [
-    "MISCELLANEOUS VEHICLE CODE"
-   ],
-   "disposition": "CLOSED: SUBJECT ARRESTED",
-   "disposition_date": "2026-11-25",
-   "hidden_default": false,
-   "id": "2026054905",
-   "occurred_from": "2026-10-01T00:18:00-07:00",
-   "occurred_to": "2026-10-01T00:18:00-07:00",
-   "place": {
-    "address": "1199 VETERAN AVE/WILSHIRE BLVD",
-    "kind": "address",
-    "lat": 34.057737674515,
-    "lon": -118.447810702176,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-10-01T00:18:35-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Vehicle code violation"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "FIELD INTERVIEWED",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "s4e2c755a8100f5",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-10-01T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "s076137961fcc01",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-10-01T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "s2ac773e83be18c",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-10-01T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUSPICIOUS CIRCUMSTANCES"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054876",
-   "occurred_from": "2026-09-30T22:26:17-07:00",
-   "occurred_to": "2026-09-30T22:26:17-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T22:26:17-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Suspicious activity"
-  },
-  {
-   "case_id": null,
-   "category": "theft",
-   "charges": [
-    "PETTY THEFT REPORT"
-   ],
-   "disposition": "CANCELLED BY REPORTING PARTY",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054869",
-   "occurred_from": "2026-09-30T22:15:40-07:00",
-   "occurred_to": "2026-09-30T22:15:40-07:00",
-   "place": {
-    "address": "945 WEYBURN TER",
-    "kind": "address",
-    "lat": 34.061617064534,
-    "lon": -118.448435109568,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T22:15:40-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Theft"
-  },
-  {
-   "case_id": null,
-   "category": "vehicle",
-   "charges": [
-    "MISDEMEANOR HIT AND RUN REPORT"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054845",
-   "occurred_from": "2026-09-30T21:05:27-07:00",
-   "occurred_to": "2026-09-30T21:05:27-07:00",
-   "place": {
-    "address": "602 CHARLES E YOUNG DR E",
-    "kind": "address",
-    "lat": 34.0695409,
-    "lon": -118.4402402,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T21:05:27-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Hit and run"
-  },
-  {
-   "case_id": null,
-   "category": "admin",
-   "charges": [
-    "MISC PC CODE VIOLATION"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054837",
-   "occurred_from": "2026-09-30T20:42:38-07:00",
-   "occurred_to": "2026-09-30T20:42:38-07:00",
-   "place": {
-    "address": "601 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.06788777535,
-    "lon": -118.445084717395,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T20:42:38-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Miscellaneous report"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUSPICIOUS CIRCUMSTANCES"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054809",
-   "occurred_from": "2026-09-30T18:05:40-07:00",
-   "occurred_to": "2026-09-30T18:05:40-07:00",
-   "place": {
-    "address": "265 DE NEVE DR",
-    "kind": "address",
-    "lat": 34.073515813527,
-    "lon": -118.45310516925,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T18:05:40-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Suspicious activity"
-  },
-  {
-   "case_id": "26-1826",
-   "category": "admin",
-   "charges": [
-    "LOST PROPERTY REPORT"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": "2026-10-02",
-   "hidden_default": true,
-   "id": "2026054802",
-   "occurred_from": "2026-09-24T18:15:00-07:00",
-   "occurred_to": "2026-09-26T00:00:00-07:00",
-   "place": {
-    "address": "757 WESTWOOD PZ",
-    "kind": "building",
-    "lat": 34.065912663582,
-    "lon": -118.445274621639,
-    "name": "RONALD REAGAN UCLA MEDICAL CENTER",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T17:02:04-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Property report"
-  },
-  {
-   "case_id": "26-1825",
-   "category": "weapons",
-   "charges": [
-    "CARRY CONCEALED WEAPON IN VEHICLE"
-   ],
-   "disposition": "CLOSED: SUBJECT ARRESTED",
-   "disposition_date": "2026-10-02",
-   "hidden_default": false,
-   "id": "2026054800",
-   "occurred_from": "2026-09-30T16:42:42-07:00",
-   "occurred_to": "2026-09-30T16:42:43-07:00",
-   "place": {
-    "address": "3752 SAWTELLE BLVD/BIONA DR",
-    "kind": "address",
-    "lat": 34.012310361238,
-    "lon": -118.420331180844,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T16:42:43-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Weapon offence"
-  },
-  {
-   "case_id": "26-1824",
-   "category": "admin",
-   "charges": [
-    "LOST PROPERTY REPORT"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": "2026-10-02",
-   "hidden_default": true,
-   "id": "2026054763",
-   "occurred_from": "2026-09-30T07:45:00-07:00",
-   "occurred_to": "2026-09-30T12:00:00-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T13:34:42-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Property report"
-  },
-  {
-   "case_id": null,
-   "category": "admin",
-   "charges": [
-    "LICENSE PLATE READER HIT"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054758",
-   "occurred_from": "2026-09-30T13:07:41-07:00",
-   "occurred_to": "2026-09-30T13:07:41-07:00",
-   "place": {
-    "address": "601 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.06788777535,
-    "lon": -118.445084717395,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T13:07:41-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Plate reader hit"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "UNAUTHORIZED SUBJECTS"
-   ],
-   "disposition": "INFORMATION ONLY",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054748",
-   "occurred_from": "2026-09-30T12:30:44-07:00",
-   "occurred_to": "2026-09-30T12:30:44-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T12:30:44-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Unauthorized people"
-  },
-  {
-   "case_id": "26-1823",
-   "category": "burglary",
-   "charges": [
-    "BURGLARY - FROM MOTOR VEHICLE"
-   ],
-   "disposition": "CLOSED: NO FURTHER ACTION",
-   "disposition_date": "2026-10-08",
-   "hidden_default": false,
-   "id": "2026054724",
-   "occurred_from": "2026-09-29T16:00:16-07:00",
-   "occurred_to": "2026-09-30T11:00:17-07:00",
-   "place": {
-    "address": "699 VETERAN AVE/STRATHMORE DR",
-    "kind": "address",
-    "lat": 34.064011201073,
-    "lon": -118.453222516701,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T11:27:28-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Burglary"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "BURGLARY ALARM"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054669",
-   "occurred_from": "2026-09-30T06:04:19-07:00",
-   "occurred_to": "2026-09-30T06:04:19-07:00",
-   "place": {
-    "address": "11000-BLOCK KINROSS AVE",
-    "kind": "block",
-    "lat": 34.0595114,
-    "lon": -118.4478524,
-    "name": null,
-    "radius_m": 80
-   },
-   "reported_at": "2026-09-30T06:04:19-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Burglar alarm"
-  },
-  {
-   "case_id": "26-1822",
-   "category": "other",
-   "charges": [
-    "WARRANT ARREST"
-   ],
-   "disposition": "REFERRED TO OUTSIDE AGENCY",
-   "disposition_date": "2026-10-02",
-   "hidden_default": false,
-   "id": "2026054668",
-   "occurred_from": "2026-09-30T05:36:00-07:00",
-   "occurred_to": "2026-09-30T05:36:00-07:00",
-   "place": {
-    "address": "11000-BLOCK KINROSS AVE",
-    "kind": "block",
-    "lat": 34.0595114,
-    "lon": -118.4478524,
-    "name": null,
-    "radius_m": 80
-   },
-   "reported_at": "2026-09-30T05:35:46-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Warrant arrest"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUBJECT REFUSING TO LEAVE"
-   ],
-   "disposition": "REFERRED TO OUTSIDE AGENCY",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054661",
-   "occurred_from": "2026-09-30T04:15:30-07:00",
-   "occurred_to": "2026-09-30T04:15:30-07:00",
-   "place": {
-    "address": "10933 WEYBURN AVE",
-    "kind": "address",
-    "lat": 34.06264181839,
-    "lon": -118.446467242161,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T04:15:30-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Refusing to leave"
-  },
-  {
-   "case_id": "26-1821",
-   "category": "suspicious",
-   "charges": [
-    "CA REGS:VIOLATE FIRE SAFETY ON UNIVERSITY PROPERTY"
-   ],
-   "disposition": "CLOSED: SUBJECT ARRESTED",
-   "disposition_date": "2026-11-13",
-   "hidden_default": false,
-   "id": "2026054658",
-   "occurred_from": "2026-09-30T04:06:07-07:00",
-   "occurred_to": "2026-09-30T04:06:07-07:00",
-   "place": {
-    "address": "10945 LE CONTE AVE",
-    "kind": "building",
-    "lat": 34.063721715198,
-    "lon": -118.446163460777,
-    "name": "PETER UEBERROTH BUILDING",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-30T04:06:07-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Campus rules violation"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054607",
-   "occurred_from": "2026-09-29T22:01:46-07:00",
-   "occurred_to": "2026-09-29T22:01:46-07:00",
-   "place": {
-    "address": "270 DE NEVE DR",
-    "kind": "building",
-    "lat": 34.074407788029,
-    "lon": -118.453211304328,
-    "name": "RIEBER TERRACE",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T22:01:46-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054594",
-   "occurred_from": "2026-09-29T21:12:55-07:00",
-   "occurred_to": "2026-09-29T21:12:55-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T21:12:55-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": "26-1820",
-   "category": "suspicious",
-   "charges": [
-    "DISORDERLY CONDUCT:LOITER/ETC PRIVATE PROPERTY"
-   ],
-   "disposition": "UNFOUNDED",
-   "disposition_date": "2026-10-20",
-   "hidden_default": false,
-   "id": "2026054591",
-   "occurred_from": "2026-09-29T20:45:58-07:00",
-   "occurred_to": "2026-09-29T20:45:58-07:00",
-   "place": {
-    "address": "765 WEYBURN TER",
-    "kind": "building",
-    "lat": 34.0628331786,
-    "lon": -118.451128060052,
-    "name": "MAGNOLIA COURT",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T20:55:58-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Disorderly conduct"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUSPICIOUS CIRCUMSTANCES"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054576",
-   "occurred_from": "2026-09-29T19:26:37-07:00",
-   "occurred_to": "2026-09-29T19:26:37-07:00",
-   "place": {
-    "address": "301 CHARLES E YOUNG DR E",
-    "kind": "address",
-    "lat": 34.068806225173,
-    "lon": -118.448414338071,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T19:26:37-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Suspicious activity"
-  },
-  {
-   "case_id": "26-1819",
-   "category": "vehicle",
-   "charges": [
-    "TRAFFIC COLLISION REPORT"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": "2026-10-22",
-   "hidden_default": false,
-   "id": "2026054567",
-   "occurred_from": "2026-09-29T18:24:00-07:00",
-   "occurred_to": "2026-09-29T18:24:00-07:00",
-   "place": {
-    "address": "399 CHARLES E YOUNG DR W/DE NEVE DR",
-    "kind": "address",
-    "lat": 34.073656101742,
-    "lon": -118.439699640565,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T18:22:48-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Traffic collision"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUSPICIOUS CIRCUMSTANCES"
-   ],
-   "disposition": "UNABLE TO LOCATE",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054558",
-   "occurred_from": "2026-09-29T17:55:23-07:00",
-   "occurred_to": "2026-09-29T17:55:23-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T17:55:23-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Suspicious activity"
-  },
-  {
-   "case_id": null,
-   "category": "theft",
-   "charges": [
-    "PETTY THEFT REPORT"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054540",
-   "occurred_from": "2026-09-29T16:17:47-07:00",
-   "occurred_to": "2026-09-29T16:17:47-07:00",
-   "place": {
-    "address": "920 WEYBURN PL",
-    "kind": "address",
-    "lat": 34.0619854,
-    "lon": -118.4487832,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T16:17:47-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Theft"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "DISTURBING THE PEACE"
-   ],
-   "disposition": "UNABLE TO LOCATE",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054535",
-   "occurred_from": "2026-09-29T15:53:57-07:00",
-   "occurred_to": "2026-09-29T15:53:57-07:00",
-   "place": {
-    "address": "12518 VENICE BLVD",
-    "kind": "address",
-    "lat": 34.002546806285,
-    "lon": -118.435364657923,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T15:53:57-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Disturbance"
-  },
-  {
-   "case_id": "26-1816",
-   "category": "theft",
-   "charges": [
-    "PETTY THEFT - FROM BUILDINGS"
-   ],
-   "disposition": "CLOSED: NO FURTHER ACTION",
-   "disposition_date": "2026-10-28",
-   "hidden_default": false,
-   "id": "2026054519",
-   "occurred_from": "2026-09-24T16:30:00-07:00",
-   "occurred_to": "2026-09-25T09:00:00-07:00",
-   "place": {
-    "address": "270 DE NEVE DR",
-    "kind": "building",
-    "lat": 34.074407788029,
-    "lon": -118.453211304328,
-    "name": "RIEBER TERRACE",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T14:59:28-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Theft"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUBJECT REFUSING TO LEAVE"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054510",
-   "occurred_from": "2026-09-29T14:28:34-07:00",
-   "occurred_to": "2026-09-29T14:28:34-07:00",
-   "place": {
-    "address": "820 WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.063525859659,
-    "lon": -118.445210071328,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T14:28:34-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Refusing to leave"
-  },
-  {
-   "case_id": "26-1817",
-   "category": "theft",
-   "charges": [
-    "PETTY THEFT 3 OR MORE CONVICTION:SPEC OFFENSES",
-    "APPROPRIATE LOST PROPERTY",
-    "PARAPHERNALIA - POSSESS UNLAWFUL",
-    "PROBATION VIOLATION:REARREST/REVOKE"
-   ],
-   "disposition": "CLOSED: SUBJECT ARRESTED",
-   "disposition_date": "2026-10-01",
-   "hidden_default": false,
-   "id": "2026054509",
-   "occurred_from": "2026-09-29T10:00:00-07:00",
-   "occurred_to": "2026-09-29T15:35:00-07:00",
-   "place": {
-    "address": "308 WESTWOOD PZ",
-    "kind": "building",
-    "lat": 34.073763709947,
-    "lon": -118.445122485249,
-    "name": "ACKERMAN UNION",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T14:27:01-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Theft"
-  },
-  {
-   "case_id": null,
-   "category": "other",
-   "charges": [
-    "MISSING PERSON(S)"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054505",
-   "occurred_from": "2026-09-29T14:13:08-07:00",
-   "occurred_to": "2026-09-29T14:13:08-07:00",
-   "place": {
-    "address": "720 GAYLEY AVE",
-    "kind": "address",
-    "lat": 34.0650082,
-    "lon": -118.4480506,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T14:13:08-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Missing person"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054503",
-   "occurred_from": "2026-09-29T14:09:57-07:00",
-   "occurred_to": "2026-09-29T14:09:57-07:00",
-   "place": {
-    "address": "300 MEDICAL PZ",
-    "kind": "building",
-    "lat": 34.065127970185,
-    "lon": -118.445827971787,
-    "name": "MEDICAL PLAZA 300 GOLDBERG MEDICAL BLDG",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T14:09:57-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": null,
-   "category": "theft",
-   "charges": [
-    "PETTY THEFT REPORT"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054494",
-   "occurred_from": "2026-09-29T13:03:56-07:00",
-   "occurred_to": "2026-09-29T13:03:56-07:00",
-   "place": {
-    "address": "675 CHARLES E YOUNG DR S",
-    "kind": "address",
-    "lat": 34.0670138,
-    "lon": -118.443048,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T13:03:56-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Theft"
-  },
-  {
-   "case_id": "26-1818",
-   "category": "vehicle",
-   "charges": [
-    "TRAFFIC COLLISION OPEN VEHICLE"
-   ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054492",
-   "occurred_from": "2026-09-29T12:58:17-07:00",
-   "occurred_to": "2026-09-29T12:58:17-07:00",
-   "place": {
-    "address": "615 CHARLES E YOUNG DR E",
-    "kind": "building",
-    "lat": 34.0695409,
-    "lon": -118.4402402,
-    "name": "COURT OF SCIENCES",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T12:58:17-07:00",
-   "sensitive": false,
-   "status": "open",
-   "title": "Traffic collision"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "UNAUTHORIZED SUBJECTS"
-   ],
-   "disposition": "UNABLE TO LOCATE",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054487",
-   "occurred_from": "2026-09-29T12:49:59-07:00",
-   "occurred_to": "2026-09-29T12:49:59-07:00",
-   "place": {
-    "address": "617 CHARLES E YOUNG DR S",
-    "kind": "address",
-    "lat": 34.068205,
-    "lon": -118.4421057,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T12:49:59-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Unauthorized people"
-  },
-  {
-   "case_id": "26-1815",
-   "category": "vehicle",
-   "charges": [
-    "VEHICLE TOW REPORT"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": "2026-09-30",
-   "hidden_default": false,
-   "id": "2026054458",
-   "occurred_from": "2026-09-29T11:25:00-07:00",
-   "occurred_to": "2026-09-29T12:04:00-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T11:21:30-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Vehicle towed"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUSPICIOUS CIRCUMSTANCES"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054446",
-   "occurred_from": "2026-09-29T10:45:56-07:00",
-   "occurred_to": "2026-09-29T10:45:56-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T10:45:56-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Suspicious activity"
-  },
-  {
-   "case_id": "26-1814",
-   "category": "vehicle",
-   "charges": [
-    "GRAND THEFT AUTO"
-   ],
-   "disposition": "CANCELLED REPORT",
-   "disposition_date": "2026-09-30",
-   "hidden_default": false,
-   "id": "2026054433",
-   "occurred_from": "2026-09-29T08:45:00-07:00",
-   "occurred_to": "2026-09-29T09:15:00-07:00",
-   "place": {
-    "address": "N/A",
-    "kind": "building",
-    "lat": 34.066812700185,
-    "lon": -118.450889133188,
-    "name": "GLENROCK APARTMENTS 558",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T09:24:21-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Vehicle theft"
-  },
-  {
-   "case_id": null,
-   "category": "admin",
-   "charges": [
-    "MISC PC CODE VIOLATION"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054431",
-   "occurred_from": "2026-09-29T09:19:16-07:00",
-   "occurred_to": "2026-09-29T09:19:16-07:00",
-   "place": {
-    "address": "900 WEYBURN PL",
-    "kind": "address",
-    "lat": 34.0622382,
-    "lon": -118.4488953,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T09:19:16-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Miscellaneous report"
-  },
-  {
-   "case_id": "26-1813",
-   "category": "admin",
-   "charges": [
-    "LOST PROPERTY REPORT"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": "2026-09-30",
-   "hidden_default": true,
-   "id": "2026054422",
-   "occurred_from": "2026-04-14T00:00:00-07:00",
-   "occurred_to": "2026-04-17T00:00:00-07:00",
-   "place": {
-    "address": "757 WESTWOOD PZ",
-    "kind": "building",
-    "lat": 34.065912663582,
-    "lon": -118.445274621639,
-    "name": "RONALD REAGAN UCLA MEDICAL CEN",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T08:19:26-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Property report"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "BURGLARY ALARM"
-   ],
-   "disposition": "INFORMATION ONLY",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054405",
-   "occurred_from": "2026-09-29T01:55:28-07:00",
-   "occurred_to": "2026-09-29T01:55:28-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T01:55:28-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Burglar alarm"
-  },
-  {
-   "case_id": "26-1812",
-   "category": "admin",
-   "charges": [
-    "MISCELLANEOUS HEALTH AND SAFETY CODE",
-    "WARRANT ARREST"
-   ],
-   "disposition": "CLOSED: SUBJECT ARRESTED",
-   "disposition_date": "2026-10-02",
-   "hidden_default": false,
-   "id": "2026054401",
-   "occurred_from": "2026-09-29T00:18:00-07:00",
-   "occurred_to": "2026-09-29T00:18:00-07:00",
-   "place": {
-    "address": "1249 VETERAN AVE/ASHTON AVE",
-    "kind": "address",
-    "lat": 34.056842311676,
-    "lon": -118.447042510745,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-29T00:18:09-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Miscellaneous report"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "CANCELLED BY REPORTING PARTY",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "sef65956b5c53ea",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-09-29T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "sexual",
-   "charges": [],
-   "disposition": "VICTIM NOT DESIROUS OF REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "s3d7eb3f21b13ea",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-09-29T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "sexual",
-   "charges": [],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "se54373e5e9f4ea",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-09-29T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "admin",
-   "charges": [
-    "KEEP THE PEACE"
-   ],
-   "disposition": "CANCELLED BY REPORTING PARTY",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054383",
-   "occurred_from": "2026-09-28T21:30:43-07:00",
-   "occurred_to": "2026-09-28T21:30:43-07:00",
-   "place": {
-    "address": "547 GAYLEY AVE",
-    "kind": "address",
-    "lat": 34.069211890348,
-    "lon": -118.450200420955,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T21:30:43-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Keep the peace"
-  },
-  {
-   "case_id": "26-1811",
-   "category": "vandalism",
-   "charges": [
-    "UNIVERSITY PROPERTY DAMAGE RPT"
-   ],
-   "disposition": "OPEN CASE: TO BE ASSIGNED",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054372",
-   "occurred_from": "2026-09-28T20:08:31-07:00",
-   "occurred_to": "2026-09-28T20:08:31-07:00",
-   "place": {
-    "address": "410 CHARLES E YOUNG DR W",
-    "kind": "building",
-    "lat": 34.0700614,
-    "lon": -118.4490237,
-    "name": "ACOSTA TRAINING CENTER",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T20:08:31-07:00",
-   "sensitive": false,
-   "status": "open",
-   "title": "Property damage"
-  },
-  {
-   "case_id": null,
-   "category": "vehicle",
-   "charges": [
-    "GRAND THEFT AUTO"
-   ],
-   "disposition": "CANCELLED BY REPORTING PARTY",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054358",
-   "occurred_from": "2026-09-28T18:35:59-07:00",
-   "occurred_to": "2026-09-28T18:35:59-07:00",
-   "place": {
-    "address": "675 CHARLES E YOUNG DR S",
-    "kind": "address",
-    "lat": 34.0670138,
-    "lon": -118.443048,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T18:35:59-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Vehicle theft"
-  },
-  {
-   "case_id": "26-1810",
-   "category": "theft",
-   "charges": [
-    "GRAND THEFT - OTHER",
-    "WARRANT ARREST"
-   ],
-   "disposition": "CLOSED: SUBJECT ARRESTED",
-   "disposition_date": "2026-09-30",
-   "hidden_default": false,
-   "id": "2026054352",
-   "occurred_from": "2026-09-16T21:00:00-07:00",
-   "occurred_to": "2026-09-28T20:45:00-07:00",
-   "place": {
-    "address": "470 GAYLEY AVE",
-    "kind": "address",
-    "lat": 34.070628005896,
-    "lon": -118.452350930452,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T18:08:41-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Theft"
-  },
-  {
-   "case_id": "26-1809",
-   "category": "violent",
-   "charges": [
-    "BATTERY"
-   ],
-   "disposition": "CLOSED / INACTIVE: NO LEADS",
-   "disposition_date": "2026-10-06",
-   "hidden_default": false,
-   "id": "2026054345",
-   "occurred_from": "2026-09-28T16:59:00-07:00",
-   "occurred_to": "2026-09-28T16:59:00-07:00",
-   "place": {
-    "address": "10899 LE CONTE AVE/WESTWOOD PZ",
-    "kind": "address",
-    "lat": 34.063733132531,
-    "lon": -118.445274876007,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T17:00:05-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Battery"
-  },
-  {
-   "case_id": null,
-   "category": "vehicle",
-   "charges": [
-    "MISDEMEANOR HIT AND RUN REPORT"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054344",
-   "occurred_from": "2026-09-28T16:53:40-07:00",
-   "occurred_to": "2026-09-28T16:53:40-07:00",
-   "place": {
-    "address": "336 CHARLES E YOUNG DR N",
-    "kind": "address",
-    "lat": 34.07672954556,
-    "lon": -118.440674393144,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T16:53:40-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Hit and run"
-  },
-  {
-   "case_id": null,
-   "category": "theft",
-   "charges": [
-    "PETTY THEFT REPORT"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054342",
-   "occurred_from": "2026-09-28T16:39:21-07:00",
-   "occurred_to": "2026-09-28T16:39:21-07:00",
-   "place": {
-    "address": "280 DE NEVE DR",
-    "kind": "address",
-    "lat": 34.0739957175,
-    "lon": -118.453051588964,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T16:39:21-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Theft"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "FIRE ALARM"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054341",
-   "occurred_from": "2026-09-28T16:26:51-07:00",
-   "occurred_to": "2026-09-28T16:26:51-07:00",
-   "place": {
-    "address": "240 DE NEVE DR",
-    "kind": "building",
-    "lat": 34.075608237417,
-    "lon": -118.453605538619,
-    "name": "HEDRICK SUMMIT",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T16:26:51-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Fire alarm"
-  },
-  {
-   "case_id": "26-1808",
-   "category": "suspicious",
-   "charges": [
-    "CA REGS:VIOLATE NUDITY ON UNIVERSITY PROPERTY"
-   ],
-   "disposition": "CLOSED: SUBJECT ARRESTED",
-   "disposition_date": "2026-09-30",
-   "hidden_default": false,
-   "id": "2026054325",
-   "occurred_from": "2026-09-28T13:46:00-07:00",
-   "occurred_to": "2026-09-28T13:46:00-07:00",
-   "place": {
-    "address": "337 CHARLES E YOUNG DRIVE E",
-    "kind": "building",
-    "lat": 34.06918459971,
-    "lon": -118.448547608103,
-    "name": "PUBLIC AFFAIRS BUILDING",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T13:46:57-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Campus rules violation"
-  },
-  {
-   "case_id": "26-1807",
-   "category": "theft",
-   "charges": [
-    "PETTY THEFT - FROM BUILDINGS"
-   ],
-   "disposition": "VICTIM NOT DESIROUS OF REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054312",
-   "occurred_from": "2026-09-23T15:45:00-07:00",
-   "occurred_to": "2026-09-24T00:00:00-07:00",
-   "place": {
-    "address": "351 CHARLES E YOUNG DRIVE W",
-    "kind": "building",
-    "lat": 34.072975098267,
-    "lon": -118.439705519515,
-    "name": "DE NEVE PLAZA",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T13:06:48-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Theft"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUSPICIOUS CIRCUMSTANCES"
-   ],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054310",
-   "occurred_from": "2026-09-28T12:52:29-07:00",
-   "occurred_to": "2026-09-28T12:52:29-07:00",
-   "place": {
-    "address": "602 CHARLES E YOUNG DR E",
-    "kind": "address",
-    "lat": 34.0695409,
-    "lon": -118.4402402,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T12:52:29-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Suspicious activity"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "BURGLARY ALARM"
-   ],
-   "disposition": "NON-CRIMINAL MATTER",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054296",
-   "occurred_from": "2026-09-28T11:38:50-07:00",
-   "occurred_to": "2026-09-28T11:38:50-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T11:38:50-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Burglar alarm"
-  },
-  {
-   "case_id": "26-1806",
-   "category": "theft",
-   "charges": [
-    "PETTY THEFT - OTHER"
-   ],
-   "disposition": "VICTIM NOT DESIROUS OF REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054290",
-   "occurred_from": "2026-09-28T09:30:00-07:00",
-   "occurred_to": "2026-09-28T10:30:00-07:00",
-   "place": {
-    "address": "1031 GLENDON AVE",
-    "kind": "address",
-    "lat": 34.061992367309,
-    "lon": -118.444224978949,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T11:19:55-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Theft"
-  },
-  {
-   "case_id": null,
-   "category": "alarm_fire",
-   "charges": [
-    "AUDIBLE ALARM"
-   ],
-   "disposition": "REPORT TAKEN",
-   "disposition_date": null,
-   "hidden_default": true,
-   "id": "2026054276",
-   "occurred_from": "2026-09-28T10:42:08-07:00",
-   "occurred_to": "2026-09-28T10:42:08-07:00",
-   "place": {
-    "address": "720 GAYLEY AVE",
-    "kind": "building",
-    "lat": 34.0650082,
-    "lon": -118.4480506,
-    "name": "PARKING STRUCTURE 1",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T10:42:08-07:00",
-   "sensitive": false,
-   "status": "unknown",
-   "title": "Audible alarm"
-  },
-  {
-   "case_id": "26-1805",
-   "category": "vehicle",
-   "charges": [
-    "TAKE VEHICLE W/O OWNER`S CONSENT/VEHICLE THEFT"
-   ],
-   "disposition": "OPEN CASE",
-   "disposition_date": "2026-09-29",
-   "hidden_default": false,
-   "id": "2026054268",
-   "occurred_from": "2026-09-27T11:00:00-07:00",
-   "occurred_to": "2026-09-28T09:30:00-07:00",
-   "place": {
-    "address": "527 MIDVALE AVE",
-    "kind": "building",
-    "lat": 34.067682689561,
-    "lon": -118.45257560606,
-    "name": "527 MIDVALE APARTMENTS",
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T10:15:58-07:00",
-   "sensitive": false,
-   "status": "open",
-   "title": "Vehicle theft"
-  },
-  {
-   "case_id": null,
-   "category": "suspicious",
-   "charges": [
-    "SUSPICIOUS CIRCUMSTANCES"
-   ],
-   "disposition": "INFORMATION ONLY",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "2026054261",
-   "occurred_from": "2026-09-28T09:27:15-07:00",
-   "occurred_to": "2026-09-28T09:27:15-07:00",
-   "place": {
-    "address": null,
-    "kind": "none",
-    "lat": null,
-    "lon": null,
-    "name": null,
-    "radius_m": 0
-   },
-   "reported_at": "2026-09-28T09:27:15-07:00",
-   "sensitive": false,
-   "status": "closed",
-   "title": "Suspicious activity"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "INFORMATION ONLY",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "sec76e93639df0b",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-09-28T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
-  },
-  {
-   "case_id": null,
-   "category": "mental_medical",
-   "charges": [],
-   "disposition": "DETAIL HANDLED: NO REPORT",
-   "disposition_date": null,
-   "hidden_default": false,
-   "id": "sd1f086a6fe0b3d",
-   "occurred_from": null,
-   "occurred_to": null,
-   "place": {
-    "kind": "area",
-    "lat": 34.0689,
-    "lon": -118.4452,
-    "radius_m": 400
-   },
-   "reported_at": "2026-09-28T00:00:00-07:00",
-   "sensitive": true,
-   "status": "closed",
-   "title": "Sensitive report"
   }
  ],
- "generated_at": "2026-12-02T10:26:32-08:00",
+ "generated_at": "2026-12-03T11:04:20-08:00",
  "schema": 1,
  "source": {
-  "fetched_at": "2026-12-02T18:25:10.082462+00:00",
-  "log_first_day": "2026-09-28",
-  "log_last_day": "2026-11-27",
+  "fetched_at": "2026-12-03T19:02:08.996892+00:00",
+  "log_first_day": "2026-10-03",
+  "log_last_day": "2026-12-02",
   "name": "UCLA PD Daily Crime and Fire Log",
-  "sha256": "50bfb1a1b413aaacc38980b22739c0407ae6c95dcc697c09616ee199e10c119e",
-  "unchanged_since": "2026-11-28T00:39:42.169241+00:00",
+  "sha256": "3d65808772cd68bf890539f385c83ec2644852a55d6e8d56ab6c285c4b9183f7",
+  "unchanged_since": "2026-12-03T19:02:08.996892+00:00",
   "url": "https://ucla.app.box.com/index.php?rm=box_download_shared_file&shared_name=1bdwjhok3hx4nsoiky8yp8l78yezqhe9&file_id=f_367602245517"
  }
 }
