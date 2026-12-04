@@ -3183,8 +3183,8 @@
    "place": {
     "address": "308 PORTOLA PLAZA",
     "kind": "address",
-    "lat": 34.0709641,
-    "lon": -118.4410156,
+    "lat": 34.0729843,
+    "lon": -118.4396466,
     "name": null,
     "radius_m": 0
    },
@@ -10316,8 +10316,8 @@
    "place": {
     "address": "LE CONTE AVE/GAYLEY AVE",
     "kind": "address",
-    "lat": 34.0639918,
-    "lon": -118.448286,
+    "lat": 34.0639185,
+    "lon": -118.448082,
     "name": null,
     "radius_m": 0
    },
@@ -12138,8 +12138,8 @@
    "place": {
     "address": "WESTWOOD BLVD/WILSHIRE BLVD",
     "kind": "address",
-    "lat": 34.0591667,
-    "lon": -118.4408333,
+    "lat": 34.0598952,
+    "lon": -118.441236,
     "name": null,
     "radius_m": 0
    },
@@ -12645,8 +12645,8 @@
    "place": {
     "address": "2800-BLOCK WILSHIRE BLVD",
     "kind": "block",
-    "lat": 34.0443496,
-    "lon": -118.4671754,
+    "lat": 34.0602852,
+    "lon": -118.4382396,
     "name": null,
     "radius_m": 80
    },
@@ -13419,8 +13419,8 @@
    "place": {
     "address": "611 CHARLES E YOUNG DR E",
     "kind": "building",
-    "lat": 34.0709741,
-    "lon": -118.4396451,
+    "lat": 34.0695409,
+    "lon": -118.4402402,
     "name": "BOYER HALL",
     "radius_m": 0
    },
@@ -15051,8 +15051,8 @@
    "place": {
     "address": "622 ROSE AVENUE",
     "kind": "building",
-    "lat": 34.0177637,
-    "lon": -118.4370969,
+    "lat": 34.017202,
+    "lon": -118.4380945,
     "name": "VFC - IRMA COLEN ADMINISTRATION BUILDING",
     "radius_m": 0
    },
@@ -34498,10 +34498,10 @@
    "title": "Sensitive report"
   }
  ],
- "generated_at": "2026-12-03T14:16:16-08:00",
+ "generated_at": "2026-12-04T03:39:49-08:00",
  "schema": 1,
  "source": {
-  "fetched_at": "2026-12-03T22:14:38.562009+00:00",
+  "fetched_at": "2026-12-04T11:38:22.085141+00:00",
   "log_first_day": "2026-10-04",
   "log_last_day": "2026-12-03",
   "name": "UCLA PD Daily Crime and Fire Log",
