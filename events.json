@@ -2744,8 +2744,8 @@
    "place": {
     "address": "101 WESTWOOD PLAZA",
     "kind": "building",
-    "lat": 34.0735751,
-    "lon": -118.4451679,
+    "lat": 34.0736615,
+    "lon": -118.4450488,
     "name": "INTRAMURAL FIELD",
     "radius_m": 0
    },
@@ -12138,8 +12138,8 @@
    "place": {
     "address": "WESTWOOD BLVD/WILSHIRE BLVD",
     "kind": "address",
-    "lat": 34.0598952,
-    "lon": -118.441236,
+    "lat": 34.0591667,
+    "lon": -118.4408333,
     "name": null,
     "radius_m": 0
    },
@@ -12645,8 +12645,8 @@
    "place": {
     "address": "2800-BLOCK WILSHIRE BLVD",
     "kind": "block",
-    "lat": 34.0443496,
-    "lon": -118.4671754,
+    "lat": 34.0602852,
+    "lon": -118.4382396,
     "name": null,
     "radius_m": 80
    },
@@ -13419,8 +13419,8 @@
    "place": {
     "address": "611 CHARLES E YOUNG DR E",
     "kind": "building",
-    "lat": 34.0695409,
-    "lon": -118.4402402,
+    "lat": 34.0709741,
+    "lon": -118.4396451,
     "name": "BOYER HALL",
     "radius_m": 0
    },
@@ -34498,10 +34498,10 @@
    "title": "Sensitive report"
   }
  ],
- "generated_at": "2026-12-04T16:05:54-08:00",
+ "generated_at": "2026-12-04T20:39:57-08:00",
  "schema": 1,
  "source": {
-  "fetched_at": "2026-12-05T00:04:20.947400+00:00",
+  "fetched_at": "2026-12-05T04:38:31.648641+00:00",
   "log_first_day": "2026-10-04",
   "log_last_day": "2026-12-03",
   "name": "UCLA PD Daily Crime and Fire Log",
