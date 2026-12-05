@@ -2744,8 +2744,8 @@
    "place": {
     "address": "101 WESTWOOD PLAZA",
     "kind": "building",
-    "lat": 34.0736615,
-    "lon": -118.4450488,
+    "lat": 34.0735751,
+    "lon": -118.4451679,
     "name": "INTRAMURAL FIELD",
     "radius_m": 0
    },
@@ -3183,8 +3183,8 @@
    "place": {
     "address": "308 PORTOLA PLAZA",
     "kind": "address",
-    "lat": 34.0729843,
-    "lon": -118.4396466,
+    "lat": 34.0709641,
+    "lon": -118.4410156,
     "name": null,
     "radius_m": 0
    },
@@ -8049,8 +8049,8 @@
    "place": {
     "address": "612 CHARLES E YOUNG DR E",
     "kind": "address",
-    "lat": 34.0695409,
-    "lon": -118.4402402,
+    "lat": 34.0709741,
+    "lon": -118.4396451,
     "name": null,
     "radius_m": 0
    },
@@ -11391,8 +11391,8 @@
    "place": {
     "address": "612 CHARLES E YOUNG DR E",
     "kind": "address",
-    "lat": 34.0695409,
-    "lon": -118.4402402,
+    "lat": 34.0709741,
+    "lon": -118.4396451,
     "name": null,
     "radius_m": 0
    },
@@ -12645,8 +12645,8 @@
    "place": {
     "address": "2800-BLOCK WILSHIRE BLVD",
     "kind": "block",
-    "lat": 34.0602852,
-    "lon": -118.4382396,
+    "lat": 34.0443496,
+    "lon": -118.4671754,
     "name": null,
     "radius_m": 80
    },
@@ -15051,8 +15051,8 @@
    "place": {
     "address": "622 ROSE AVENUE",
     "kind": "building",
-    "lat": 34.017202,
-    "lon": -118.4380945,
+    "lat": 34.0190801,
+    "lon": -118.4287593,
     "name": "VFC - IRMA COLEN ADMINISTRATION BUILDING",
     "radius_m": 0
    },
@@ -34498,10 +34498,10 @@
    "title": "Sensitive report"
   }
  ],
- "generated_at": "2026-12-04T03:39:49-08:00",
+ "generated_at": "2026-12-04T16:05:54-08:00",
  "schema": 1,
  "source": {
-  "fetched_at": "2026-12-04T11:38:22.085141+00:00",
+  "fetched_at": "2026-12-05T00:04:20.947400+00:00",
   "log_first_day": "2026-10-04",
   "log_last_day": "2026-12-03",
   "name": "UCLA PD Daily Crime and Fire Log",
