@@ -4109,8 +4109,8 @@
    "place": {
     "address": "101 WESTWOOD PLAZA",
     "kind": "building",
-    "lat": 34.0735751,
-    "lon": -118.4451679,
+    "lat": 34.0736615,
+    "lon": -118.4450488,
     "name": "INTRAMURAL FIELD",
     "radius_m": 0
    },
@@ -9414,8 +9414,8 @@
    "place": {
     "address": "612 CHARLES E YOUNG DR E",
     "kind": "address",
-    "lat": 34.0709741,
-    "lon": -118.4396451,
+    "lat": 34.0683922,
+    "lon": -118.4403219,
     "name": null,
     "radius_m": 0
    },
@@ -12756,8 +12756,8 @@
    "place": {
     "address": "612 CHARLES E YOUNG DR E",
     "kind": "address",
-    "lat": 34.0709741,
-    "lon": -118.4396451,
+    "lat": 34.0683922,
+    "lon": -118.4403219,
     "name": null,
     "radius_m": 0
    },
@@ -14784,8 +14784,8 @@
    "place": {
     "address": "611 CHARLES E YOUNG DR E",
     "kind": "building",
-    "lat": 34.0683922,
-    "lon": -118.4403219,
+    "lat": 34.0709741,
+    "lon": -118.4396451,
     "name": "BOYER HALL",
     "radius_m": 0
    },
@@ -35141,10 +35141,10 @@
    "title": "Sensitive report"
   }
  ],
- "generated_at": "2026-12-05T15:26:25-08:00",
+ "generated_at": "2026-12-05T20:13:04-08:00",
  "schema": 1,
  "source": {
-  "fetched_at": "2026-12-05T23:24:47.199877+00:00",
+  "fetched_at": "2026-12-06T04:11:20.974474+00:00",
   "log_first_day": "2026-10-06",
   "log_last_day": "2026-12-05",
   "name": "UCLA PD Daily Crime and Fire Log",
